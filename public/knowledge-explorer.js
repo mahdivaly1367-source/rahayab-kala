@@ -60,7 +60,7 @@ async function initKnowledgeExplorer() {
   let expanded = new Set(['store.root.all']);
   let searchTimer = null;
   let searchRequest = 0;
-  let zoom = 0.75;
+  let zoom = 0.86;
   let lastLayout = null;
   const photoSearchCache = new Map();
   const imageByNodeId = new Map();
@@ -352,10 +352,10 @@ async function initKnowledgeExplorer() {
     }
 
     roots.forEach(root => entries.push(visit(root, 0, new Set())));
-    const nodeWidth = 260;
-    const nodeHeight = 112;
-    const horizontalGap = 44;
-    const verticalGap = 168;
+    const nodeWidth = 320;
+    const nodeHeight = 150;
+    const horizontalGap = 48;
+    const verticalGap = 196;
     const topPadding = 44;
     let cursorX = 36;
 
@@ -376,27 +376,34 @@ async function initKnowledgeExplorer() {
     return { roots: entries, width, height, nodeWidth, nodeHeight, maxDepth };
   }
 
-  function wrapLabel(label, maxChars = 17, maxLines = 3) {
+  function wrapLabel(label, maxChars = 21, maxLines = 3) {
     const words = String(label || '').trim().split(/\s+/).filter(Boolean);
-    const chunks = [];
-    for (const word of words) {
-      const chars = Array.from(word);
-      for (let index = 0; index < chars.length; index += maxChars) {
-        chunks.push(chars.slice(index, index + maxChars).join(''));
-      }
-    }
     const lines = [];
     let line = '';
-    for (const chunk of chunks) {
-      const candidate = line ? line + ' ' + chunk : chunk;
+
+    for (const word of words) {
+      const chars = Array.from(word);
+      if (chars.length > maxChars) {
+        if (line) {
+          lines.push(line);
+          line = '';
+        }
+        for (let index = 0; index < chars.length; index += maxChars) {
+          lines.push(chars.slice(index, index + maxChars).join(''));
+        }
+        continue;
+      }
+
+      const candidate = line ? line + ' ' + word : word;
       if (Array.from(candidate).length > maxChars && line) {
         lines.push(line);
-        line = chunk;
+        line = word;
       } else {
         line = candidate;
       }
     }
     if (line) lines.push(line);
+
     if (lines.length > maxLines) {
       const visible = lines.slice(0, maxLines);
       const last = Array.from(visible[maxLines - 1]);
@@ -429,18 +436,18 @@ async function initKnowledgeExplorer() {
     const thumbnail = imageByNodeId.get(node.id);
     group.appendChild(svg('rect', {
       class: 'kg-thumb-back',
-      x: 11, y: 15, width: 58, height: 58, rx: 12
+      x: 14, y: 20, width: 68, height: 68, rx: 14
     }));
     if (thumbnail && isTrustedProductImage(thumbnail)) {
       const clipId = 'kg-clip-' + node.id.replace(/[^a-zA-Z0-9_-]/g, '-');
       const defs = svg('defs');
       const clip = svg('clipPath', { id: clipId });
-      clip.appendChild(svg('rect', { x: 11, y: 15, width: 58, height: 58, rx: 12 }));
+      clip.appendChild(svg('rect', { x: 14, y: 20, width: 68, height: 68, rx: 14 }));
       defs.appendChild(clip);
       group.appendChild(defs);
       group.appendChild(svg('image', {
         href: imageProxyUrl(thumbnail),
-        x: 11, y: 15, width: 58, height: 58,
+        x: 14, y: 20, width: 68, height: 68,
         preserveAspectRatio: 'xMidYMid slice',
         'clip-path': 'url(#' + clipId + ')',
         class: 'kg-node-image'
@@ -449,23 +456,29 @@ async function initKnowledgeExplorer() {
       const iconClass = isProduct(node) ? 'product' : node.axis === 'store_taxonomy' ? 'store' : 'concept';
       group.appendChild(svg('rect', {
         class: 'kg-thumb-placeholder ' + iconClass,
-        x: 11, y: 15, width: 58, height: 58, rx: 12
+        x: 14, y: 20, width: 68, height: 68, rx: 14
       }));
       group.appendChild(svg('text', {
         class: 'kg-node-icon',
-        x: 40, y: 52,
+        x: 48, y: 62,
         'text-anchor': 'middle'
       }, nodeIcon(node)));
     }
 
-    const labelLines = wrapLabel(node.label, 17, 3);
-    const labelStartY = labelLines.length === 1 ? 51 : labelLines.length === 2 ? 41 : 31;
+    const labelLines = wrapLabel(node.label, 21, 3);
+    const labelStartY = labelLines.length === 1 ? 68 : labelLines.length === 2 ? 57 : 46;
     const labelText = svg('text', {
-      class: 'kg-svg-label', x: layout.nodeWidth - 27, y: labelStartY,
-      'text-anchor': 'end', direction: 'rtl'
+      class: 'kg-svg-label',
+      x: layout.nodeWidth - 24,
+      y: labelStartY,
+      'text-anchor': 'start',
+      direction: 'rtl'
     });
     labelLines.forEach((line, index) => {
-      labelText.appendChild(svg('tspan', { x: layout.nodeWidth - 27, dy: index === 0 ? 0 : 18 }, line));
+      labelText.appendChild(svg('tspan', {
+        x: layout.nodeWidth - 24,
+        dy: index === 0 ? 0 : 22
+      }, line));
     });
     labelText.appendChild(svg('title', {}, node.label));
     group.appendChild(labelText);
@@ -478,13 +491,21 @@ async function initKnowledgeExplorer() {
     const subText = node.evidence_status === 'legacy_reference_unverified'
       ? 'مرجع تاریخی · تأییدنشده' + (childCount ? ' · ' + childCount + ' زیرشاخه' : '')
       : baseSubText;
-    group.appendChild(svg('text', {
+    const subtitleLines = wrapLabel(subText, 28, 2);
+    const subtitleText = svg('text', {
       class: 'kg-svg-subtitle',
-      x: layout.nodeWidth - 15,
-      y: 98,
-      'text-anchor': 'end',
+      x: layout.nodeWidth - 16,
+      y: 119,
+      'text-anchor': 'start',
       direction: 'rtl'
-    }, subText));
+    });
+    subtitleLines.forEach((line, index) => {
+      subtitleText.appendChild(svg('tspan', {
+        x: layout.nodeWidth - 16,
+        dy: index === 0 ? 0 : 15
+      }, line));
+    });
+    group.appendChild(subtitleText);
 
     if (childCount) {
       group.appendChild(svg('circle', {
