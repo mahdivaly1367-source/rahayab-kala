@@ -7,7 +7,7 @@ const { getGraph, getSummary, searchKnowledge, normalizeFa } = require('../src/k
 test('graph has stable version and populated multidimensional axes', () => {
   const graph = getGraph();
   const summary = getSummary();
-  assert.equal(graph.graph_version, '1.1.0');
+  assert.equal(graph.graph_version, '2.0.0');
   assert.equal(summary.counts.topics, 13);
   assert.ok(summary.counts.nodes > 100);
   assert.ok(summary.counts.relations > 100);
@@ -17,20 +17,30 @@ test('graph has stable version and populated multidimensional axes', () => {
   assert.ok(summary.axes.store_taxonomy > 0);
 });
 
-test('first discovery layer uses broad topic headings, not store subcategories', () => {
+test('category tree starts at a synthetic root with the 18 current top-level store categories', () => {
   const graph = getGraph();
-  const topics = graph.nodes.filter(node => node.node_type === 'topic').sort((a, b) => a.display_order - b.display_order);
-  assert.equal(topics.length, 13);
-  assert.equal(topics[0].label, 'فناوری و ارتباطات');
-  const mobility = topics.find(node => node.id === 'topic.mobility');
-  assert.ok(mobility);
-  assert.ok(graph.relations.some(edge => edge.type === 'topic_contains' && edge.source === mobility.id && edge.target === 'store.root.09'));
-  assert.ok(!topics.some(node => node.id === 'store.root.09'));
-  const motorcycle = graph.nodes.find(node => node.axis === 'store_taxonomy' && node.label === 'موتورسیکلت');
-  assert.ok(motorcycle);
-  assert.ok(graph.relations.some(edge => edge.type === 'child_of' && edge.source === motorcycle.id && edge.target === 'store.root.09'));
+  const root = graph.nodes.find(node => node.id === 'store.root.all');
+  assert.ok(root);
+  assert.equal(root.label, 'دسته‌بندی‌های دیجی‌کالا');
+  assert.equal(root.status, 'synthetic_navigation_root');
+  const top = graph.relations.filter(edge => edge.type === 'child_of' && edge.target === root.id)
+    .map(edge => graph.nodes.find(node => node.id === edge.source))
+    .filter(Boolean);
+  assert.equal(top.length, 18);
+  assert.ok(top.every(node => node.id.startsWith('store.root.') && node.id !== 'store.root.all'));
+  assert.equal(top[0].label, 'موبایل');
+  assert.equal(top[17].label, 'محصولات بومی و محلی');
 });
 
+test('legacy category references remain visibly unverified', () => {
+  const graph = getGraph();
+  const legacy = graph.nodes.filter(node => node.taxonomy_origin === 'community_legacy_snapshot');
+  assert.ok(legacy.length > 100);
+  assert.ok(legacy.every(node => node.evidence_status === 'legacy_reference_unverified'));
+  assert.ok(legacy.some(node => node.label === 'موتور برق'));
+  assert.ok(graph.category_tree_counts.source_reference_categories >= legacy.length);
+  assert.match(graph.category_tree_policy, /legacy_reference_unverified/);
+});
 test('topic aliases are indexed by semantic search', () => {
   const result = searchKnowledge('فناوری');
   assert.ok(result.results.some(item => item.node_id === 'topic.technology'));
