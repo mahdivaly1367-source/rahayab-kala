@@ -2,17 +2,11 @@
 
 const baseGraph = require('../../data/knowledge/knowledge-graph-fa.json');
 const categoryReference = require('../../data/research/digikala-category-reference-legacy-fa.json');
+const naming = require('./category-naming');
+const namingStandard = naming.getNamingStandard();
 
 function normalizeFa(value) {
-  return String(value || '')
-    .toLowerCase()
-    .replace(/[يى]/g, 'ی')
-    .replace(/[ك]/g, 'ک')
-    .replace(/[\u200c\u200f\u200e\u200b]/g, ' ')
-    .replace(/[ًٌٍَُِّْ]/g, '')
-    .replace(/[.,،؛:()[\]{}"'«»!?؟]/g, ' ')
-    .replace(/\s+/g, ' ')
-    .trim();
+  return naming.normalizeSearchText(value);
 }
 
 function buildCategoryGraph() {
@@ -129,6 +123,62 @@ function buildCategoryGraph() {
     sourceToGraphId.set(item.key, targetId);
   }
 
+  // Keep the source term intact, but expose a single project-wide canonical Persian label.
+  for (const node of graph.nodes.filter(item => item.node_type === 'store_category')) {
+    const sourceLabel = String(node.source_label || node.label || '');
+    const canonical = naming.getCategoryNaming(node.id, sourceLabel, node.aliases || []);
+    node.source_label = sourceLabel;
+    node.canonical_label = canonical.canonical_label;
+    node.label = canonical.canonical_label;
+    node.aliases = canonical.aliases;
+    node.naming_standard_id = canonical.standard_id;
+    node.naming_standard_version = canonical.standard_version;
+  }
+
+  // Materialize a consistent clickable breadcrumb for every category node.
+  const categoryParents = new Map();
+  for (const edge of graph.relations.filter(item => ['child_of', 'listed_under'].includes(item.type))) {
+    const child = nodeById.get(edge.source);
+    const parent = nodeById.get(edge.target);
+    if (!child || !parent || child.node_type !== 'store_category' || parent.node_type !== 'store_category') continue;
+    const existing = categoryParents.get(child.id);
+    if (!existing || (edge.type === 'child_of' && existing.type !== 'child_of')) {
+      categoryParents.set(child.id, { id: parent.id, type: edge.type });
+    }
+  }
+
+  for (const node of graph.nodes.filter(item => item.node_type === 'store_category')) {
+    const reversedPath = [];
+    const visited = new Set([node.id]);
+    let cursor = node;
+    while (cursor && cursor.id !== syntheticRoot.id) {
+      reversedPath.push(cursor);
+      const parentInfo = categoryParents.get(cursor.id);
+      if (!parentInfo || visited.has(parentInfo.id)) break;
+      visited.add(parentInfo.id);
+      cursor = nodeById.get(parentInfo.id);
+    }
+    const path = reversedPath.reverse();
+    node.category_path = path.map(item => ({
+      id: item.id,
+      label: item.label,
+      source_label: item.source_label || null
+    }));
+    node.category_path_label = node.category_path.map(item => item.label).join(' › ');
+    node.category_level = path.length;
+    const levels = namingStandard.core_model.hierarchy_levels || [];
+    const level = levels.find(item => item.level === node.category_level) || levels[levels.length - 1];
+    node.category_level_code = level ? level.code : 'detail';
+    node.category_level_label = level ? level.label : 'زیرگونه';
+  }
+
+  graph.naming_standard = {
+    id: namingStandard.standard_id,
+    version: namingStandard.version,
+    status: namingStandard.status,
+    title: namingStandard.title
+  };
+
   graph.category_tree_counts = {
     official_root_categories: officialRoots.length,
     source_reference_categories: categoryReference.categories.length,
@@ -180,8 +230,10 @@ function getSummary() {
       categories: graph.nodes.filter(node => node.node_type === 'store_category' && node.id !== 'store.root.all').length,
       official_root_categories: graph.category_tree_counts.official_root_categories,
       source_reference_categories: graph.category_tree_counts.source_reference_categories,
-      imported_legacy_nodes: graph.category_tree_counts.imported_legacy_nodes
+      imported_legacy_nodes: graph.category_tree_counts.imported_legacy_nodes,
+      categories_with_standard_names: graph.nodes.filter(node => node.node_type === 'store_category' && node.naming_standard_version === namingStandard.version).length
     },
+    naming_standard: graph.naming_standard,
     node_types: nodeTypes,
     axes,
     relation_types: relationTypes,
@@ -254,8 +306,10 @@ function searchKnowledge(query, options = {}) {
     if (!searchableTypes.has(node.node_type)) continue;
     if (axis && node.axis !== axis) continue;
 
-    const label = normalizeFa(node.label);
+    const label = normalizeFa(node.canonical_label || node.label);
+    const sourceLabel = normalizeFa(node.source_label || '');
     const aliases = Array.isArray(node.aliases) ? node.aliases.map(normalizeFa) : [];
+    const categoryPath = normalizeFa(node.category_path_label || '');
     const description = normalizeFa(node.description || '');
     const idText = normalizeFa(node.id);
     let score = 0;
@@ -263,12 +317,16 @@ function searchKnowledge(query, options = {}) {
 
     if (label === normalizedQuery) {
       score = 100; matchedBy = 'label_exact';
+    } else if (sourceLabel && sourceLabel === normalizedQuery) {
+      score = 97; matchedBy = 'source_label_exact';
     } else if (aliases.includes(normalizedQuery)) {
       score = 95; matchedBy = 'alias_exact';
     } else if (label.includes(normalizedQuery)) {
       score = 80; matchedBy = 'label_contains';
     } else if (aliases.some(alias => alias.includes(normalizedQuery))) {
       score = 75; matchedBy = 'alias_contains';
+    } else if (categoryPath.includes(normalizedQuery)) {
+      score = 65; matchedBy = 'category_path';
     } else if (description.includes(normalizedQuery) || idText.includes(normalizedQuery)) {
       score = 45; matchedBy = 'description_or_id';
     }
@@ -281,6 +339,12 @@ function searchKnowledge(query, options = {}) {
       label: node.label,
       description: node.description || null,
       aliases: node.aliases || [],
+      source_label: node.source_label || null,
+      canonical_label: node.canonical_label || node.label,
+      category_path: node.category_path || [],
+      category_path_label: node.category_path_label || null,
+      category_level: node.category_level || null,
+      category_level_label: node.category_level_label || null,
       status: node.status || node.evidence_status || null,
       score,
       matched_by: matchedBy,
@@ -314,4 +378,8 @@ function searchKnowledge(query, options = {}) {
   };
 }
 
-module.exports = { getGraph, getSummary, searchKnowledge, normalizeFa };
+function getNamingStandard() {
+  return namingStandard;
+}
+
+module.exports = { getGraph, getSummary, searchKnowledge, normalizeFa, getNamingStandard };
