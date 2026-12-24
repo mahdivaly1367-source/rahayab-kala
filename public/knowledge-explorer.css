@@ -164,3 +164,14 @@
 .kg-svg-node.synthetic .kg-svg-label{fill:#a6293c;font-weight:900}
 .kg-svg-link{stroke:url(#kgLineGradient);stroke-width:2.1}
 .kg-graph-viewport{overscroll-behavior:contain}
+
+/* Canonical Persian category naming: visible, reusable breadcrumb pattern */
+.kg-category-breadcrumb{margin:10px 0 12px;padding:10px 12px;border:1px solid #f0d7dc;border-radius:11px;background:#fffafb}
+.kg-category-breadcrumb>strong{display:block;margin-bottom:7px;color:#8f3342;font-size:10px}
+.kg-breadcrumb-trail{display:flex;flex-wrap:wrap;align-items:center;gap:6px;min-width:0}
+.kg-breadcrumb-item{max-width:100%;padding:5px 8px;border:1px solid #eadfe2;border-radius:8px;background:#fff;color:#5a4147;font:inherit;font-size:10px;line-height:1.75;overflow-wrap:anywhere;white-space:normal;cursor:pointer}
+.kg-breadcrumb-item:hover{border-color:#e9aab4;background:#fff2f4}
+.kg-breadcrumb-item.current{border-color:#efb8c0;background:#fff0f2;color:#b72f44;font-weight:900;cursor:default}
+.kg-breadcrumb-item:disabled{opacity:1}
+.kg-breadcrumb-separator{color:#c15a6a;font-size:14px;font-weight:900}
+@media(max-width:600px){.kg-category-breadcrumb{padding:9px}.kg-breadcrumb-item{font-size:9px;padding:4px 7px}}
