@@ -1,0 +1,7209 @@
+{
+  "dataset": "rahayab-digikala-community-category-reference",
+  "schema_version": "1.0.0",
+  "data_status": "legacy_reference_unverified",
+  "origin": {
+    "repository": "BaseMax/DigikalaShopCategories",
+    "source_url": "https://github.com/BaseMax/DigikalaShopCategories",
+    "source_file_url": "https://github.com/BaseMax/DigikalaShopCategories/blob/main/categories.json",
+    "source_license": "GPL-3.0",
+    "source_license_url": "https://www.gnu.org/licenses/gpl-3.0.html",
+    "upstream_created_at": "2022-02-22",
+    "upstream_last_push_at": "2022-02-25T09:42:37Z",
+    "retrieved_at": "2026-12-24",
+    "capture_date": "در مخزن مبدأ مشخص نشده است",
+    "caveat": "این snapshot تاریخی جامعه‌محور است؛ ساختار فعلی دیجی‌کالا محسوب نمی‌شود و فقط برای کشف شاخه‌ها و تعیین مسیر بررسی به کار می‌رود."
+  },
+  "mapping_policy": {
+    "roots": "ریشه‌های ۱۸گانه از منوی عمومی فعلی دیجی‌کالا گرفته شده‌اند؛ گروه‌های ریشه‌ای قدیمی به نزدیک‌ترین ریشه فعلی نگاشت شده‌اند.",
+    "lower_levels": "همه زیرشاخه‌های این فایل با وضعیت legacy_reference_unverified وارد درخت می‌شوند تا تأیید زنده شوند.",
+    "no_current_claim": "هیچ زیرشاخه‌ای از این مرجع به‌عنوان دسته رسمی و جاری دیجی‌کالا معرفی نمی‌شود."
+  },
+  "source_roots": [
+    {
+      "source_name": "کالای دیجیتال",
+      "target_root_id": "store.root.03",
+      "mapping_note": "به ریشه فعلی متناظر منتقل شده است."
+    },
+    {
+      "source_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "target_root_id": "store.root.09",
+      "mapping_note": "گروه تاریخی ترکیبی بود؛ شاخه‌های وسیله نقلیه به خودرو و موتورسیکلت، ابزار به ابزارآلات و تجهیزات و روشنایی به خانه و آشپزخانه منتقل شده‌اند."
+    },
+    {
+      "source_name": "مد و پوشاک",
+      "target_root_id": "store.root.07",
+      "mapping_note": "به ریشه فعلی متناظر منتقل شده است."
+    },
+    {
+      "source_name": "اسباب بازی، کودک و نوزاد",
+      "target_root_id": "store.root.16",
+      "mapping_note": "به ریشه فعلی متناظر منتقل شده است."
+    },
+    {
+      "source_name": "کالای عای سوپرمارکتی",
+      "target_root_id": "store.root.15",
+      "mapping_note": "به ریشه فعلی متناظر منتقل شده است."
+    },
+    {
+      "source_name": "زیبایی و سلامت",
+      "target_root_id": "store.root.06",
+      "mapping_note": "شاخه ابزار سلامت به سلامت و پزشکی و زیورآلات به طلا و نقره منتقل شده‌اند."
+    },
+    {
+      "source_name": "خانه و آشپزخانه",
+      "target_root_id": "store.root.05",
+      "mapping_note": "به ریشه فعلی متناظر منتقل شده است."
+    },
+    {
+      "source_name": "کتاب، لوازم تحریر و هنر",
+      "target_root_id": "store.root.12",
+      "mapping_note": "به ریشه فعلی متناظر منتقل شده است."
+    },
+    {
+      "source_name": "ورزش و سفر",
+      "target_root_id": "store.root.13",
+      "mapping_note": "به ریشه فعلی متناظر منتقل شده است."
+    },
+    {
+      "source_name": "محصولات بومی و محلی",
+      "target_root_id": "store.root.18",
+      "mapping_note": "به ریشه فعلی متناظر منتقل شده است."
+    }
+  ],
+  "categories": [
+    {
+      "key": "b1_1",
+      "name": "لوازم جانبی گوشی",
+      "parent_key": null,
+      "mapped_root_id": "store.root.01",
+      "legacy_root_name": "کالای دیجیتال",
+      "source_path": [
+        "کالای دیجیتال",
+        "لوازم جانبی گوشی"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": "برای انطباق با ریشه‌های سطح اول مشاهده‌شده در منوی ۲۰۲۶ به شاخه متناظر منتقل شده است."
+    },
+    {
+      "key": "b1_1_1",
+      "name": "کیف و کاور گوشی",
+      "parent_key": "b1_1",
+      "mapped_root_id": "store.root.01",
+      "legacy_root_name": "کالای دیجیتال",
+      "source_path": [
+        "کالای دیجیتال",
+        "لوازم جانبی گوشی",
+        "کیف و کاور گوشی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b1_1_2",
+      "name": "پاوربانک",
+      "parent_key": "b1_1",
+      "mapped_root_id": "store.root.01",
+      "legacy_root_name": "کالای دیجیتال",
+      "source_path": [
+        "کالای دیجیتال",
+        "لوازم جانبی گوشی",
+        "پاوربانک"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b1_1_3",
+      "name": "پایه نگهدارنده گوشی",
+      "parent_key": "b1_1",
+      "mapped_root_id": "store.root.01",
+      "legacy_root_name": "کالای دیجیتال",
+      "source_path": [
+        "کالای دیجیتال",
+        "لوازم جانبی گوشی",
+        "پایه نگهدارنده گوشی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b1_2",
+      "name": "گوشی موبایل",
+      "parent_key": null,
+      "mapped_root_id": "store.root.01",
+      "legacy_root_name": "کالای دیجیتال",
+      "source_path": [
+        "کالای دیجیتال",
+        "گوشی موبایل"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": "برای انطباق با ریشه‌های سطح اول مشاهده‌شده در منوی ۲۰۲۶ به شاخه متناظر منتقل شده است."
+    },
+    {
+      "key": "b1_2_1",
+      "name": "سامسونگ هوآوی",
+      "parent_key": "b1_2",
+      "mapped_root_id": "store.root.01",
+      "legacy_root_name": "کالای دیجیتال",
+      "source_path": [
+        "کالای دیجیتال",
+        "گوشی موبایل",
+        "سامسونگ هوآوی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b1_2_2",
+      "name": "اپل",
+      "parent_key": "b1_2",
+      "mapped_root_id": "store.root.01",
+      "legacy_root_name": "کالای دیجیتال",
+      "source_path": [
+        "کالای دیجیتال",
+        "گوشی موبایل",
+        "اپل"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b1_2_3",
+      "name": "شیائومی",
+      "parent_key": "b1_2",
+      "mapped_root_id": "store.root.01",
+      "legacy_root_name": "کالای دیجیتال",
+      "source_path": [
+        "کالای دیجیتال",
+        "گوشی موبایل",
+        "شیائومی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b1_2_4",
+      "name": "آنر",
+      "parent_key": "b1_2",
+      "mapped_root_id": "store.root.01",
+      "legacy_root_name": "کالای دیجیتال",
+      "source_path": [
+        "کالای دیجیتال",
+        "گوشی موبایل",
+        "آنر"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b1_2_5",
+      "name": "نوکیا",
+      "parent_key": "b1_2",
+      "mapped_root_id": "store.root.01",
+      "legacy_root_name": "کالای دیجیتال",
+      "source_path": [
+        "کالای دیجیتال",
+        "گوشی موبایل",
+        "نوکیا"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b1_3",
+      "name": "واقعیت مجازی",
+      "parent_key": null,
+      "mapped_root_id": "store.root.03",
+      "legacy_root_name": "کالای دیجیتال",
+      "source_path": [
+        "کالای دیجیتال",
+        "واقعیت مجازی"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b1_4",
+      "name": "مچ بند و ساعت هوشمند",
+      "parent_key": null,
+      "mapped_root_id": "store.root.03",
+      "legacy_root_name": "کالای دیجیتال",
+      "source_path": [
+        "کالای دیجیتال",
+        "مچ بند و ساعت هوشمند"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b1_5",
+      "name": "هدفون، هدست، هندزفری",
+      "parent_key": null,
+      "mapped_root_id": "store.root.03",
+      "legacy_root_name": "کالای دیجیتال",
+      "source_path": [
+        "کالای دیجیتال",
+        "هدفون، هدست، هندزفری"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b1_6",
+      "name": "هارد، فلش و ssd",
+      "parent_key": null,
+      "mapped_root_id": "store.root.03",
+      "legacy_root_name": "کالای دیجیتال",
+      "source_path": [
+        "کالای دیجیتال",
+        "هارد، فلش و ssd"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b1_7",
+      "name": "دوربین",
+      "parent_key": null,
+      "mapped_root_id": "store.root.03",
+      "legacy_root_name": "کالای دیجیتال",
+      "source_path": [
+        "کالای دیجیتال",
+        "دوربین"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b1_7_1",
+      "name": "دوربین عکاسی دیجیتال",
+      "parent_key": "b1_7",
+      "mapped_root_id": "store.root.03",
+      "legacy_root_name": "کالای دیجیتال",
+      "source_path": [
+        "کالای دیجیتال",
+        "دوربین",
+        "دوربین عکاسی دیجیتال"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b1_7_2",
+      "name": "دوربین ورزشی و فیلم برداری",
+      "parent_key": "b1_7",
+      "mapped_root_id": "store.root.03",
+      "legacy_root_name": "کالای دیجیتال",
+      "source_path": [
+        "کالای دیجیتال",
+        "دوربین",
+        "دوربین ورزشی و فیلم برداری"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b1_7_3",
+      "name": "دوربین چاپ سریع",
+      "parent_key": "b1_7",
+      "mapped_root_id": "store.root.03",
+      "legacy_root_name": "کالای دیجیتال",
+      "source_path": [
+        "کالای دیجیتال",
+        "دوربین",
+        "دوربین چاپ سریع"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b1_8",
+      "name": "لوازم جانبی دوربین",
+      "parent_key": null,
+      "mapped_root_id": "store.root.03",
+      "legacy_root_name": "کالای دیجیتال",
+      "source_path": [
+        "کالای دیجیتال",
+        "لوازم جانبی دوربین"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b1_8_1",
+      "name": "لنز",
+      "parent_key": "b1_8",
+      "mapped_root_id": "store.root.03",
+      "legacy_root_name": "کالای دیجیتال",
+      "source_path": [
+        "کالای دیجیتال",
+        "لوازم جانبی دوربین",
+        "لنز"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b1_8_2",
+      "name": "کیف",
+      "parent_key": "b1_8",
+      "mapped_root_id": "store.root.03",
+      "legacy_root_name": "کالای دیجیتال",
+      "source_path": [
+        "کالای دیجیتال",
+        "لوازم جانبی دوربین",
+        "کیف"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b1_8_3",
+      "name": "کارت حافظه",
+      "parent_key": "b1_8",
+      "mapped_root_id": "store.root.03",
+      "legacy_root_name": "کالای دیجیتال",
+      "source_path": [
+        "کالای دیجیتال",
+        "لوازم جانبی دوربین",
+        "کارت حافظه"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b1_8_4",
+      "name": "کاغذ چاپ عکس",
+      "parent_key": "b1_8",
+      "mapped_root_id": "store.root.03",
+      "legacy_root_name": "کالای دیجیتال",
+      "source_path": [
+        "کالای دیجیتال",
+        "لوازم جانبی دوربین",
+        "کاغذ چاپ عکس"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b1_9",
+      "name": "دوربین دوچشمی و شکاری",
+      "parent_key": null,
+      "mapped_root_id": "store.root.03",
+      "legacy_root_name": "کالای دیجیتال",
+      "source_path": [
+        "کالای دیجیتال",
+        "دوربین دوچشمی و شکاری"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b1_10",
+      "name": "تلسکوپ",
+      "parent_key": null,
+      "mapped_root_id": "store.root.03",
+      "legacy_root_name": "کالای دیجیتال",
+      "source_path": [
+        "کالای دیجیتال",
+        "تلسکوپ"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b1_11",
+      "name": "پلی استیشن، ایکس باکس و بازی",
+      "parent_key": null,
+      "mapped_root_id": "store.root.03",
+      "legacy_root_name": "کالای دیجیتال",
+      "source_path": [
+        "کالای دیجیتال",
+        "پلی استیشن، ایکس باکس و بازی"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b1_12",
+      "name": "کامپیوتر و تجهیزات جانبی",
+      "parent_key": null,
+      "mapped_root_id": "store.root.03",
+      "legacy_root_name": "کالای دیجیتال",
+      "source_path": [
+        "کالای دیجیتال",
+        "کامپیوتر و تجهیزات جانبی"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b1_12_1",
+      "name": "تجهیزات مخصوص بازی",
+      "parent_key": "b1_12",
+      "mapped_root_id": "store.root.03",
+      "legacy_root_name": "کالای دیجیتال",
+      "source_path": [
+        "کالای دیجیتال",
+        "کامپیوتر و تجهیزات جانبی",
+        "تجهیزات مخصوص بازی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b1_12_2",
+      "name": "مانیتور",
+      "parent_key": "b1_12",
+      "mapped_root_id": "store.root.03",
+      "legacy_root_name": "کالای دیجیتال",
+      "source_path": [
+        "کالای دیجیتال",
+        "کامپیوتر و تجهیزات جانبی",
+        "مانیتور"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b1_12_3",
+      "name": "کیس های اسمبل شده",
+      "parent_key": "b1_12",
+      "mapped_root_id": "store.root.03",
+      "legacy_root_name": "کالای دیجیتال",
+      "source_path": [
+        "کالای دیجیتال",
+        "کامپیوتر و تجهیزات جانبی",
+        "کیس های اسمبل شده"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b1_12_4",
+      "name": "قطعات داخلی کامپیوتر",
+      "parent_key": "b1_12",
+      "mapped_root_id": "store.root.03",
+      "legacy_root_name": "کالای دیجیتال",
+      "source_path": [
+        "کالای دیجیتال",
+        "کامپیوتر و تجهیزات جانبی",
+        "قطعات داخلی کامپیوتر"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b1_12_5",
+      "name": "ماوس",
+      "parent_key": "b1_12",
+      "mapped_root_id": "store.root.03",
+      "legacy_root_name": "کالای دیجیتال",
+      "source_path": [
+        "کالای دیجیتال",
+        "کامپیوتر و تجهیزات جانبی",
+        "ماوس"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b1_12_6",
+      "name": "کیبورد",
+      "parent_key": "b1_12",
+      "mapped_root_id": "store.root.03",
+      "legacy_root_name": "کالای دیجیتال",
+      "source_path": [
+        "کالای دیجیتال",
+        "کامپیوتر و تجهیزات جانبی",
+        "کیبورد"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b1_13",
+      "name": "لپ تاپ",
+      "parent_key": null,
+      "mapped_root_id": "store.root.02",
+      "legacy_root_name": "کالای دیجیتال",
+      "source_path": [
+        "کالای دیجیتال",
+        "لپ تاپ"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": "برای انطباق با ریشه‌های سطح اول مشاهده‌شده در منوی ۲۰۲۶ به شاخه متناظر منتقل شده است."
+    },
+    {
+      "key": "b1_14",
+      "name": "لوازم جانبی لپتاپ",
+      "parent_key": null,
+      "mapped_root_id": "store.root.02",
+      "legacy_root_name": "کالای دیجیتال",
+      "source_path": [
+        "کالای دیجیتال",
+        "لوازم جانبی لپتاپ"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": "برای انطباق با ریشه‌های سطح اول مشاهده‌شده در منوی ۲۰۲۶ به شاخه متناظر منتقل شده است."
+    },
+    {
+      "key": "b1_14_1",
+      "name": "کیف کوله و کاور",
+      "parent_key": "b1_14",
+      "mapped_root_id": "store.root.02",
+      "legacy_root_name": "کالای دیجیتال",
+      "source_path": [
+        "کالای دیجیتال",
+        "لوازم جانبی لپتاپ",
+        "کیف کوله و کاور"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b1_14_2",
+      "name": "کابل صدا،AUX و HDMI",
+      "parent_key": "b1_14",
+      "mapped_root_id": "store.root.02",
+      "legacy_root_name": "کالای دیجیتال",
+      "source_path": [
+        "کالای دیجیتال",
+        "لوازم جانبی لپتاپ",
+        "کابل صدا،AUX و HDMI"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b1_15",
+      "name": "تبلت",
+      "parent_key": null,
+      "mapped_root_id": "store.root.03",
+      "legacy_root_name": "کالای دیجیتال",
+      "source_path": [
+        "کالای دیجیتال",
+        "تبلت"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b1_16",
+      "name": "شارژر تبلت و موبایل",
+      "parent_key": null,
+      "mapped_root_id": "store.root.01",
+      "legacy_root_name": "کالای دیجیتال",
+      "source_path": [
+        "کالای دیجیتال",
+        "شارژر تبلت و موبایل"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": "برای انطباق با ریشه‌های سطح اول مشاهده‌شده در منوی ۲۰۲۶ به شاخه متناظر منتقل شده است."
+    },
+    {
+      "key": "b1_17",
+      "name": "کیف،کاور،لوازم جانبی تبلت",
+      "parent_key": null,
+      "mapped_root_id": "store.root.03",
+      "legacy_root_name": "کالای دیجیتال",
+      "source_path": [
+        "کالای دیجیتال",
+        "کیف،کاور،لوازم جانبی تبلت"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b1_18",
+      "name": "باتری",
+      "parent_key": null,
+      "mapped_root_id": "store.root.03",
+      "legacy_root_name": "کالای دیجیتال",
+      "source_path": [
+        "کالای دیجیتال",
+        "باتری"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b1_19",
+      "name": "دوربین های تحت شبکه",
+      "parent_key": null,
+      "mapped_root_id": "store.root.03",
+      "legacy_root_name": "کالای دیجیتال",
+      "source_path": [
+        "کالای دیجیتال",
+        "دوربین های تحت شبکه"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b1_20",
+      "name": "مودم و تجهیزات شبکه",
+      "parent_key": null,
+      "mapped_root_id": "store.root.03",
+      "legacy_root_name": "کالای دیجیتال",
+      "source_path": [
+        "کالای دیجیتال",
+        "مودم و تجهیزات شبکه"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b1_21",
+      "name": "ماشین های اداری",
+      "parent_key": null,
+      "mapped_root_id": "store.root.03",
+      "legacy_root_name": "کالای دیجیتال",
+      "source_path": [
+        "کالای دیجیتال",
+        "ماشین های اداری"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b1_21_1",
+      "name": "تلفن، بیسیم و سانترال",
+      "parent_key": "b1_21",
+      "mapped_root_id": "store.root.03",
+      "legacy_root_name": "کالای دیجیتال",
+      "source_path": [
+        "کالای دیجیتال",
+        "ماشین های اداری",
+        "تلفن، بیسیم و سانترال"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b1_21_2",
+      "name": "فکس",
+      "parent_key": "b1_21",
+      "mapped_root_id": "store.root.03",
+      "legacy_root_name": "کالای دیجیتال",
+      "source_path": [
+        "کالای دیجیتال",
+        "ماشین های اداری",
+        "فکس"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b1_21_3",
+      "name": "پرینتر",
+      "parent_key": "b1_21",
+      "mapped_root_id": "store.root.03",
+      "legacy_root_name": "کالای دیجیتال",
+      "source_path": [
+        "کالای دیجیتال",
+        "ماشین های اداری",
+        "پرینتر"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b1_21_4",
+      "name": "لوازم جانبی اداری",
+      "parent_key": "b1_21",
+      "mapped_root_id": "store.root.03",
+      "legacy_root_name": "کالای دیجیتال",
+      "source_path": [
+        "کالای دیجیتال",
+        "ماشین های اداری",
+        "لوازم جانبی اداری"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b2_1",
+      "name": "خودروهای ایرانی و خارجی",
+      "parent_key": null,
+      "mapped_root_id": "store.root.09",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "خودروهای ایرانی و خارجی"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b2_2",
+      "name": "موتور سیکلت",
+      "parent_key": null,
+      "mapped_root_id": "store.root.09",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "موتور سیکلت"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b2_3",
+      "name": "لوازم جانبی خودرو و موتورسیکلت",
+      "parent_key": null,
+      "mapped_root_id": "store.root.09",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "لوازم جانبی خودرو و موتورسیکلت"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b2_3_1",
+      "name": "لوازم تزیینی",
+      "parent_key": "b2_3",
+      "mapped_root_id": "store.root.09",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "لوازم جانبی خودرو و موتورسیکلت",
+        "لوازم تزیینی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b2_3_2",
+      "name": "سیستم صوتی و تصویری",
+      "parent_key": "b2_3",
+      "mapped_root_id": "store.root.09",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "لوازم جانبی خودرو و موتورسیکلت",
+        "سیستم صوتی و تصویری"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b2_3_3",
+      "name": "نظافت و نگهداری خودرو",
+      "parent_key": "b2_3",
+      "mapped_root_id": "store.root.09",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "لوازم جانبی خودرو و موتورسیکلت",
+        "نظافت و نگهداری خودرو"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b2_3_4",
+      "name": "کلاه کاسکت و لوازم جانبی موتور",
+      "parent_key": "b2_3",
+      "mapped_root_id": "store.root.09",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "لوازم جانبی خودرو و موتورسیکلت",
+        "کلاه کاسکت و لوازم جانبی موتور"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b2_4",
+      "name": "لوازم یدکی خودرو و موتورسیکلت",
+      "parent_key": null,
+      "mapped_root_id": "store.root.09",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "لوازم یدکی خودرو و موتورسیکلت"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b2_4_1",
+      "name": "دیسک و صفحع کلاج",
+      "parent_key": "b2_4",
+      "mapped_root_id": "store.root.09",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "لوازم یدکی خودرو و موتورسیکلت",
+        "دیسک و صفحع کلاج"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b2_4_2",
+      "name": "جلوبندی و تعلیق",
+      "parent_key": "b2_4",
+      "mapped_root_id": "store.root.09",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "لوازم یدکی خودرو و موتورسیکلت",
+        "جلوبندی و تعلیق"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b2_4_3",
+      "name": "چراغ خودرو",
+      "parent_key": "b2_4",
+      "mapped_root_id": "store.root.09",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "لوازم یدکی خودرو و موتورسیکلت",
+        "چراغ خودرو"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b2_4_4",
+      "name": "تسمه خودرو",
+      "parent_key": "b2_4",
+      "mapped_root_id": "store.root.09",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "لوازم یدکی خودرو و موتورسیکلت",
+        "تسمه خودرو"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b2_4_5",
+      "name": "کمک فنر",
+      "parent_key": "b2_4",
+      "mapped_root_id": "store.root.09",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "لوازم یدکی خودرو و موتورسیکلت",
+        "کمک فنر"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b2_5",
+      "name": "لوازم مصرفی خودرو و موتور سیکلت",
+      "parent_key": null,
+      "mapped_root_id": "store.root.09",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "لوازم مصرفی خودرو و موتور سیکلت"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b2_5_1",
+      "name": "لاستیک و تایر",
+      "parent_key": "b2_5",
+      "mapped_root_id": "store.root.09",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "لوازم مصرفی خودرو و موتور سیکلت",
+        "لاستیک و تایر"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b2_5_2",
+      "name": "لنت ترمز",
+      "parent_key": "b2_5",
+      "mapped_root_id": "store.root.09",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "لوازم مصرفی خودرو و موتور سیکلت",
+        "لنت ترمز"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b2_5_3",
+      "name": "روغن موتور و ضدیخ",
+      "parent_key": "b2_5",
+      "mapped_root_id": "store.root.09",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "لوازم مصرفی خودرو و موتور سیکلت",
+        "روغن موتور و ضدیخ"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b2_5_4",
+      "name": "مکمل سوخت و روغن و انواع فیلتر",
+      "parent_key": "b2_5",
+      "mapped_root_id": "store.root.09",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "لوازم مصرفی خودرو و موتور سیکلت",
+        "مکمل سوخت و روغن و انواع فیلتر"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b2_6",
+      "name": "ابزار برقی",
+      "parent_key": null,
+      "mapped_root_id": "store.root.11",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "ابزار برقی"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": "برای انطباق با ریشه‌های سطح اول مشاهده‌شده در منوی ۲۰۲۶ به شاخه متناظر منتقل شده است."
+    },
+    {
+      "key": "b2_6_1",
+      "name": "دریل ، پیچ گوشتی برقی  و شارژی",
+      "parent_key": "b2_6",
+      "mapped_root_id": "store.root.11",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "ابزار برقی",
+        "دریل ، پیچ گوشتی برقی  و شارژی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b2_6_2",
+      "name": "فرز و سنگ رومیزی",
+      "parent_key": "b2_6",
+      "mapped_root_id": "store.root.11",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "ابزار برقی",
+        "فرز و سنگ رومیزی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b2_6_3",
+      "name": "موتور برق",
+      "parent_key": "b2_6",
+      "mapped_root_id": "store.root.11",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "ابزار برقی",
+        "موتور برق"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b2_6_4",
+      "name": "مکنده و دمنده",
+      "parent_key": "b2_6",
+      "mapped_root_id": "store.root.11",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "ابزار برقی",
+        "مکنده و دمنده"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b2_6_5",
+      "name": "کارواش",
+      "parent_key": "b2_6",
+      "mapped_root_id": "store.root.11",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "ابزار برقی",
+        "کارواش"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b2_6_6",
+      "name": "کمپرسور و جک خودرو",
+      "parent_key": "b2_6",
+      "mapped_root_id": "store.root.11",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "ابزار برقی",
+        "کمپرسور و جک خودرو"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b2_6_7",
+      "name": "ابزار همه کاره برقی و شارژری",
+      "parent_key": "b2_6",
+      "mapped_root_id": "store.root.11",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "ابزار برقی",
+        "ابزار همه کاره برقی و شارژری"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b2_7",
+      "name": "ابزار غیربرقی",
+      "parent_key": null,
+      "mapped_root_id": "store.root.11",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "ابزار غیربرقی"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": "برای انطباق با ریشه‌های سطح اول مشاهده‌شده در منوی ۲۰۲۶ به شاخه متناظر منتقل شده است."
+    },
+    {
+      "key": "b2_7_1",
+      "name": "ابزار دستی",
+      "parent_key": "b2_7",
+      "mapped_root_id": "store.root.11",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "ابزار غیربرقی",
+        "ابزار دستی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b2_7_2",
+      "name": "مجموعه ابزار",
+      "parent_key": "b2_7",
+      "mapped_root_id": "store.root.11",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "ابزار غیربرقی",
+        "مجموعه ابزار"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b2_7_3",
+      "name": "نردبان",
+      "parent_key": "b2_7",
+      "mapped_root_id": "store.root.11",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "ابزار غیربرقی",
+        "نردبان"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b2_7_4",
+      "name": "پیچ گوشتی و فازمتر",
+      "parent_key": "b2_7",
+      "mapped_root_id": "store.root.11",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "ابزار غیربرقی",
+        "پیچ گوشتی و فازمتر"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b2_7_5",
+      "name": "نظم دهنده ابزار",
+      "parent_key": "b2_7",
+      "mapped_root_id": "store.root.11",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "ابزار غیربرقی",
+        "نظم دهنده ابزار"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b2_7_6",
+      "name": "متر، تراز، اندازه گیری دقیق",
+      "parent_key": "b2_7",
+      "mapped_root_id": "store.root.11",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "ابزار غیربرقی",
+        "متر، تراز، اندازه گیری دقیق"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b2_7_7",
+      "name": "لوازم روانکاری",
+      "parent_key": "b2_7",
+      "mapped_root_id": "store.root.11",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "ابزار غیربرقی",
+        "لوازم روانکاری"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b2_7_8",
+      "name": "چسب صنعتی",
+      "parent_key": "b2_7",
+      "mapped_root_id": "store.root.11",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "ابزار غیربرقی",
+        "چسب صنعتی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b2_8",
+      "name": "لوازم و یراق آلات ساختمانی",
+      "parent_key": null,
+      "mapped_root_id": "store.root.11",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "لوازم و یراق آلات ساختمانی"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": "برای انطباق با ریشه‌های سطح اول مشاهده‌شده در منوی ۲۰۲۶ به شاخه متناظر منتقل شده است."
+    },
+    {
+      "key": "b2_8_1",
+      "name": "شیرآلات",
+      "parent_key": "b2_8",
+      "mapped_root_id": "store.root.11",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "لوازم و یراق آلات ساختمانی",
+        "شیرآلات"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b2_8_2",
+      "name": "رنگ",
+      "parent_key": "b2_8",
+      "mapped_root_id": "store.root.11",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "لوازم و یراق آلات ساختمانی",
+        "رنگ"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b2_8_3",
+      "name": "دستگیره در",
+      "parent_key": "b2_8",
+      "mapped_root_id": "store.root.11",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "لوازم و یراق آلات ساختمانی",
+        "دستگیره در"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b2_9",
+      "name": "لوازم باغبانی",
+      "parent_key": null,
+      "mapped_root_id": "store.root.11",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "لوازم باغبانی"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": "برای انطباق با ریشه‌های سطح اول مشاهده‌شده در منوی ۲۰۲۶ به شاخه متناظر منتقل شده است."
+    },
+    {
+      "key": "b2_9_1",
+      "name": "قیچی، چاقو و ابزار باغبانی",
+      "parent_key": "b2_9",
+      "mapped_root_id": "store.root.11",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "لوازم باغبانی",
+        "قیچی، چاقو و ابزار باغبانی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b2_9_2",
+      "name": "بذر و تخم گیاهان",
+      "parent_key": "b2_9",
+      "mapped_root_id": "store.root.11",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "لوازم باغبانی",
+        "بذر و تخم گیاهان"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b2_9_3",
+      "name": "تبر ، بیل و کلنگ",
+      "parent_key": "b2_9",
+      "mapped_root_id": "store.root.11",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "لوازم باغبانی",
+        "تبر ، بیل و کلنگ"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b2_9_4",
+      "name": "خاک، کود وآفت کش",
+      "parent_key": "b2_9",
+      "mapped_root_id": "store.root.11",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "لوازم باغبانی",
+        "خاک، کود وآفت کش"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b2_10",
+      "name": "نور و روشنایی",
+      "parent_key": null,
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "نور و روشنایی"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": "برای انطباق با ریشه‌های سطح اول مشاهده‌شده در منوی ۲۰۲۶ به شاخه متناظر منتقل شده است."
+    },
+    {
+      "key": "b2_10_1",
+      "name": "لوستر و آباژور",
+      "parent_key": "b2_10",
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "نور و روشنایی",
+        "لوستر و آباژور"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b2_10_2",
+      "name": "لامپ",
+      "parent_key": "b2_10",
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "نور و روشنایی",
+        "لامپ"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b2_10_3",
+      "name": "چندراهی برق و محافظ ولتاژ",
+      "parent_key": "b2_10",
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "نور و روشنایی",
+        "چندراهی برق و محافظ ولتاژ"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b2_11",
+      "name": "تجهیزات ایمنی و کار",
+      "parent_key": null,
+      "mapped_root_id": "store.root.11",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "تجهیزات ایمنی و کار"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": "برای انطباق با ریشه‌های سطح اول مشاهده‌شده در منوی ۲۰۲۶ به شاخه متناظر منتقل شده است."
+    },
+    {
+      "key": "b2_11_1",
+      "name": "کفش ایمنی",
+      "parent_key": "b2_11",
+      "mapped_root_id": "store.root.11",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "تجهیزات ایمنی و کار",
+        "کفش ایمنی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b2_12",
+      "name": "حفاظتی و امنیتی",
+      "parent_key": null,
+      "mapped_root_id": "store.root.11",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "حفاظتی و امنیتی"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": "برای انطباق با ریشه‌های سطح اول مشاهده‌شده در منوی ۲۰۲۶ به شاخه متناظر منتقل شده است."
+    },
+    {
+      "key": "b2_12_1",
+      "name": "گاوصندوق",
+      "parent_key": "b2_12",
+      "mapped_root_id": "store.root.11",
+      "legacy_root_name": "خودرو، ابزار و تجهیزات صنعتی",
+      "source_path": [
+        "خودرو، ابزار و تجهیزات صنعتی",
+        "حفاظتی و امنیتی",
+        "گاوصندوق"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_1",
+      "name": "مردانه",
+      "parent_key": null,
+      "mapped_root_id": "store.root.07",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "مردانه"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_2",
+      "name": "لباس مردانه",
+      "parent_key": null,
+      "mapped_root_id": "store.root.07",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "لباس مردانه"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_2_1",
+      "name": "تی شرت و پولوشرت",
+      "parent_key": "b3_2",
+      "mapped_root_id": "store.root.07",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "لباس مردانه",
+        "تی شرت و پولوشرت"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_2_2",
+      "name": "پیراهن",
+      "parent_key": "b3_2",
+      "mapped_root_id": "store.root.07",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "لباس مردانه",
+        "پیراهن"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_2_3",
+      "name": "شلوار",
+      "parent_key": "b3_2",
+      "mapped_root_id": "store.root.07",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "لباس مردانه",
+        "شلوار"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_2_4",
+      "name": "شلوار",
+      "parent_key": "b3_2",
+      "mapped_root_id": "store.root.07",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "لباس مردانه",
+        "شلوار"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_2_5",
+      "name": "لباس زیر",
+      "parent_key": "b3_2",
+      "mapped_root_id": "store.root.07",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "لباس مردانه",
+        "لباس زیر"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_3",
+      "name": "کفش مردانه",
+      "parent_key": null,
+      "mapped_root_id": "store.root.07",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "کفش مردانه"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_3_1",
+      "name": "کفش روزمره",
+      "parent_key": "b3_3",
+      "mapped_root_id": "store.root.07",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "کفش مردانه",
+        "کفش روزمره"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_3_2",
+      "name": "کفش رسمی",
+      "parent_key": "b3_3",
+      "mapped_root_id": "store.root.07",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "کفش مردانه",
+        "کفش رسمی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_4",
+      "name": "اکسسوری مردانه",
+      "parent_key": null,
+      "mapped_root_id": "store.root.07",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "اکسسوری مردانه"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_4_1",
+      "name": "ساعت",
+      "parent_key": "b3_4",
+      "mapped_root_id": "store.root.07",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "اکسسوری مردانه",
+        "ساعت"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_4_2",
+      "name": "کیف",
+      "parent_key": "b3_4",
+      "mapped_root_id": "store.root.07",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "اکسسوری مردانه",
+        "کیف"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_4_3",
+      "name": "کمربند",
+      "parent_key": "b3_4",
+      "mapped_root_id": "store.root.07",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "اکسسوری مردانه",
+        "کمربند"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_5",
+      "name": "زنانه",
+      "parent_key": null,
+      "mapped_root_id": "store.root.07",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "زنانه"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_6",
+      "name": "لباس زنانه",
+      "parent_key": null,
+      "mapped_root_id": "store.root.07",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "لباس زنانه"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_6_1",
+      "name": "پوشش اسلامی و مانتو",
+      "parent_key": "b3_6",
+      "mapped_root_id": "store.root.07",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "لباس زنانه",
+        "پوشش اسلامی و مانتو"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_6_2",
+      "name": "بلوز و شومیز",
+      "parent_key": "b3_6",
+      "mapped_root_id": "store.root.07",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "لباس زنانه",
+        "بلوز و شومیز"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_6_3",
+      "name": "شلوار و سرهمی",
+      "parent_key": "b3_6",
+      "mapped_root_id": "store.root.07",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "لباس زنانه",
+        "شلوار و سرهمی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_6_4",
+      "name": "لباس زیر",
+      "parent_key": "b3_6",
+      "mapped_root_id": "store.root.07",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "لباس زنانه",
+        "لباس زیر"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_7",
+      "name": "کفش زنانه",
+      "parent_key": null,
+      "mapped_root_id": "store.root.07",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "کفش زنانه"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_7_1",
+      "name": "کفش روزمره",
+      "parent_key": "b3_7",
+      "mapped_root_id": "store.root.07",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "کفش زنانه",
+        "کفش روزمره"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_7_2",
+      "name": "کفش تخت",
+      "parent_key": "b3_7",
+      "mapped_root_id": "store.root.07",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "کفش زنانه",
+        "کفش تخت"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_8",
+      "name": "اکسسوری زنانه",
+      "parent_key": null,
+      "mapped_root_id": "store.root.07",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "اکسسوری زنانه"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_8_1",
+      "name": "ساعت",
+      "parent_key": "b3_8",
+      "mapped_root_id": "store.root.07",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "اکسسوری زنانه",
+        "ساعت"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_8_2",
+      "name": "کیف",
+      "parent_key": "b3_8",
+      "mapped_root_id": "store.root.07",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "اکسسوری زنانه",
+        "کیف"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_8_3",
+      "name": "شال و روسری",
+      "parent_key": "b3_8",
+      "mapped_root_id": "store.root.07",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "اکسسوری زنانه",
+        "شال و روسری"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_9",
+      "name": "زیورآلات زنانه",
+      "parent_key": null,
+      "mapped_root_id": "store.root.07",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "زیورآلات زنانه"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_9_1",
+      "name": "دستبند",
+      "parent_key": "b3_9",
+      "mapped_root_id": "store.root.07",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "زیورآلات زنانه",
+        "دستبند"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_9_2",
+      "name": "گوشواره",
+      "parent_key": "b3_9",
+      "mapped_root_id": "store.root.07",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "زیورآلات زنانه",
+        "گوشواره"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_9_3",
+      "name": "گردنبند",
+      "parent_key": "b3_9",
+      "mapped_root_id": "store.root.07",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "زیورآلات زنانه",
+        "گردنبند"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_10",
+      "name": "زیورآلات طلا زنانه",
+      "parent_key": null,
+      "mapped_root_id": "store.root.08",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "زیورآلات طلا زنانه"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": "برای انطباق با ریشه‌های سطح اول مشاهده‌شده در منوی ۲۰۲۶ به شاخه متناظر منتقل شده است."
+    },
+    {
+      "key": "b3_10_1",
+      "name": "دستبند",
+      "parent_key": "b3_10",
+      "mapped_root_id": "store.root.08",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "زیورآلات طلا زنانه",
+        "دستبند"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_10_2",
+      "name": "گوشواره",
+      "parent_key": "b3_10",
+      "mapped_root_id": "store.root.08",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "زیورآلات طلا زنانه",
+        "گوشواره"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_10_3",
+      "name": "آویز",
+      "parent_key": "b3_10",
+      "mapped_root_id": "store.root.08",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "زیورآلات طلا زنانه",
+        "آویز"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_10_4",
+      "name": "گردنبد",
+      "parent_key": "b3_10",
+      "mapped_root_id": "store.root.08",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "زیورآلات طلا زنانه",
+        "گردنبد"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_11",
+      "name": "زیورآلات نقره زنانه",
+      "parent_key": null,
+      "mapped_root_id": "store.root.08",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "زیورآلات نقره زنانه"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": "برای انطباق با ریشه‌های سطح اول مشاهده‌شده در منوی ۲۰۲۶ به شاخه متناظر منتقل شده است."
+    },
+    {
+      "key": "b3_12",
+      "name": "عینک آفتابی زنانه",
+      "parent_key": null,
+      "mapped_root_id": "store.root.07",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "عینک آفتابی زنانه"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_13",
+      "name": "عینک آفتابی مردانه",
+      "parent_key": null,
+      "mapped_root_id": "store.root.07",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "عینک آفتابی مردانه"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_14",
+      "name": "پوشاک ورزشی مردانه",
+      "parent_key": null,
+      "mapped_root_id": "store.root.07",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "پوشاک ورزشی مردانه"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_15",
+      "name": "پوشاک ورزشی زنانه",
+      "parent_key": null,
+      "mapped_root_id": "store.root.07",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "پوشاک ورزشی زنانه"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_16",
+      "name": "کفش ورزشی مردانه",
+      "parent_key": null,
+      "mapped_root_id": "store.root.07",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "کفش ورزشی مردانه"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_17",
+      "name": "کفش ورزشی زنانه",
+      "parent_key": null,
+      "mapped_root_id": "store.root.07",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "کفش ورزشی زنانه"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_18",
+      "name": "پوشاک ورزشی پسرانه",
+      "parent_key": null,
+      "mapped_root_id": "store.root.07",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "پوشاک ورزشی پسرانه"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_19",
+      "name": "پوشاک ورزشی دخترانه",
+      "parent_key": null,
+      "mapped_root_id": "store.root.07",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "پوشاک ورزشی دخترانه"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_20",
+      "name": "کفش ورزشی پسرانه",
+      "parent_key": null,
+      "mapped_root_id": "store.root.07",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "کفش ورزشی پسرانه"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_21",
+      "name": "کفش ورزشی دخترانه",
+      "parent_key": null,
+      "mapped_root_id": "store.root.07",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "کفش ورزشی دخترانه"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_22",
+      "name": "کوله پشتی مردانه",
+      "parent_key": null,
+      "mapped_root_id": "store.root.07",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "کوله پشتی مردانه"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_23",
+      "name": "بچگانه",
+      "parent_key": null,
+      "mapped_root_id": "store.root.07",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "بچگانه"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_23_1",
+      "name": "نوازد",
+      "parent_key": "b3_23",
+      "mapped_root_id": "store.root.07",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "بچگانه",
+        "نوازد"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_23_2",
+      "name": "پسرانه",
+      "parent_key": "b3_23",
+      "mapped_root_id": "store.root.07",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "بچگانه",
+        "پسرانه"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b3_23_3",
+      "name": "دخترانه",
+      "parent_key": "b3_23",
+      "mapped_root_id": "store.root.07",
+      "legacy_root_name": "مد و پوشاک",
+      "source_path": [
+        "مد و پوشاک",
+        "بچگانه",
+        "دخترانه"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_1",
+      "name": "بهداشت و حمام کودک و نوازد",
+      "parent_key": null,
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "بهداشت و حمام کودک و نوازد"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_1_1",
+      "name": "پوشاک",
+      "parent_key": "b4_1",
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "بهداشت و حمام کودک و نوازد",
+        "پوشاک"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_1_2",
+      "name": "دستمال مرطوب",
+      "parent_key": "b4_1",
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "بهداشت و حمام کودک و نوازد",
+        "دستمال مرطوب"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_1_3",
+      "name": "حوله",
+      "parent_key": "b4_1",
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "بهداشت و حمام کودک و نوازد",
+        "حوله"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_1_4",
+      "name": "وان حمام نوزاد",
+      "parent_key": "b4_1",
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "بهداشت و حمام کودک و نوازد",
+        "وان حمام نوزاد"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_1_5",
+      "name": "مینی واش",
+      "parent_key": "b4_1",
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "بهداشت و حمام کودک و نوازد",
+        "مینی واش"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_1_6",
+      "name": "شامپو کودک و نوزاد",
+      "parent_key": "b4_1",
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "بهداشت و حمام کودک و نوازد",
+        "شامپو کودک و نوزاد"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_2",
+      "name": "پوشاک و کفش کودک و نوازد",
+      "parent_key": null,
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "پوشاک و کفش کودک و نوازد"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_2_1",
+      "name": "لباس کودک و لباس نوزادی",
+      "parent_key": "b4_2",
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "پوشاک و کفش کودک و نوازد",
+        "لباس کودک و لباس نوزادی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_2_2",
+      "name": "کفش",
+      "parent_key": "b4_2",
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "پوشاک و کفش کودک و نوازد",
+        "کفش"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_2_3",
+      "name": "کفش ورزشی",
+      "parent_key": "b4_2",
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "پوشاک و کفش کودک و نوازد",
+        "کفش ورزشی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_2_4",
+      "name": "جوراب و پاپوش کودک و نوزاد",
+      "parent_key": "b4_2",
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "پوشاک و کفش کودک و نوازد",
+        "جوراب و پاپوش کودک و نوزاد"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_2_5",
+      "name": "کلاه و پیشبند نوزاد",
+      "parent_key": "b4_2",
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "پوشاک و کفش کودک و نوازد",
+        "کلاه و پیشبند نوزاد"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_3",
+      "name": "تبلت",
+      "parent_key": null,
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "تبلت"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_4",
+      "name": "PS4 ، XBOX و بازی",
+      "parent_key": null,
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "PS4 ، XBOX و بازی"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_5",
+      "name": "اسباب بازی",
+      "parent_key": null,
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "اسباب بازی"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_5_1",
+      "name": "فکری  و آموزشی",
+      "parent_key": "b4_5",
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "اسباب بازی",
+        "فکری  و آموزشی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_5_2",
+      "name": "پازل، لگو و ساختنی",
+      "parent_key": "b4_5",
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "اسباب بازی",
+        "پازل، لگو و ساختنی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_5_3",
+      "name": "عروسک و فیگور",
+      "parent_key": "b4_5",
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "اسباب بازی",
+        "عروسک و فیگور"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_5_4",
+      "name": "اسپینر، ابزار شوخی و سرگرمی",
+      "parent_key": "b4_5",
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "اسباب بازی",
+        "اسپینر، ابزار شوخی و سرگرمی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_5_5",
+      "name": "تفنگ، تیر و لوازم بازی جنگی",
+      "parent_key": "b4_5",
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "اسباب بازی",
+        "تفنگ، تیر و لوازم بازی جنگی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_6",
+      "name": "بازی و سرگرمی کودک",
+      "parent_key": null,
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "بازی و سرگرمی کودک"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_6_1",
+      "name": "ماشین بازی ، موتور، سه چرخه",
+      "parent_key": "b4_6",
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "بازی و سرگرمی کودک",
+        "ماشین بازی ، موتور، سه چرخه"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_6_2",
+      "name": "دوچرخه",
+      "parent_key": "b4_6",
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "بازی و سرگرمی کودک",
+        "دوچرخه"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_6_3",
+      "name": "تشک بازی و پارک بازی",
+      "parent_key": "b4_6",
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "بازی و سرگرمی کودک",
+        "تشک بازی و پارک بازی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_6_4",
+      "name": "تاب و سرسره",
+      "parent_key": "b4_6",
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "بازی و سرگرمی کودک",
+        "تاب و سرسره"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_7",
+      "name": "سلامت، ایمنی و مراقبت",
+      "parent_key": null,
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "سلامت، ایمنی و مراقبت"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_7_1",
+      "name": "تصفیه هوا",
+      "parent_key": "b4_7",
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "سلامت، ایمنی و مراقبت",
+        "تصفیه هوا"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_7_2",
+      "name": "ترازو",
+      "parent_key": "b4_7",
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "سلامت، ایمنی و مراقبت",
+        "ترازو"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_7_3",
+      "name": "دوربین و پیجر اتاق کودک",
+      "parent_key": "b4_7",
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "سلامت، ایمنی و مراقبت",
+        "دوربین و پیجر اتاق کودک"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_7_4",
+      "name": "تب سنج و دماسنج",
+      "parent_key": "b4_7",
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "سلامت، ایمنی و مراقبت",
+        "تب سنج و دماسنج"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_7_5",
+      "name": "محافظ و ابزار ایمنی",
+      "parent_key": "b4_7",
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "سلامت، ایمنی و مراقبت",
+        "محافظ و ابزار ایمنی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_8",
+      "name": "خواب کودک",
+      "parent_key": null,
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "خواب کودک"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_8_1",
+      "name": "مبلمان اتاق کودک",
+      "parent_key": "b4_8",
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "خواب کودک",
+        "مبلمان اتاق کودک"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_8_2",
+      "name": "چراغ خواب کودک",
+      "parent_key": "b4_8",
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "خواب کودک",
+        "چراغ خواب کودک"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_8_3",
+      "name": "تشک کودک",
+      "parent_key": "b4_8",
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "خواب کودک",
+        "تشک کودک"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_8_4",
+      "name": "سرویس خواب",
+      "parent_key": "b4_8",
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "خواب کودک",
+        "سرویس خواب"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_8_5",
+      "name": "پتو",
+      "parent_key": "b4_8",
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "خواب کودک",
+        "پتو"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_8_6",
+      "name": "بالش شیردهی",
+      "parent_key": "b4_8",
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "خواب کودک",
+        "بالش شیردهی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_9",
+      "name": "ملزومات گردش و سفر",
+      "parent_key": null,
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "ملزومات گردش و سفر"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_9_1",
+      "name": "کالسکه و کریر",
+      "parent_key": "b4_9",
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "ملزومات گردش و سفر",
+        "کالسکه و کریر"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_9_2",
+      "name": "صندلی خودرو کودک و نوزاد",
+      "parent_key": "b4_9",
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "ملزومات گردش و سفر",
+        "صندلی خودرو کودک و نوزاد"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_9_3",
+      "name": "ساک لوازم نوزاد",
+      "parent_key": "b4_9",
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "ملزومات گردش و سفر",
+        "ساک لوازم نوزاد"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_9_4",
+      "name": "لوازم جانبی گرش و سفر",
+      "parent_key": "b4_9",
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "ملزومات گردش و سفر",
+        "لوازم جانبی گرش و سفر"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_9_5",
+      "name": "آغوشی",
+      "parent_key": "b4_9",
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "ملزومات گردش و سفر",
+        "آغوشی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_10",
+      "name": "ملزومات شخصی",
+      "parent_key": null,
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "ملزومات شخصی"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_10_1",
+      "name": "پستانک و ملزومات",
+      "parent_key": "b4_10",
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "ملزومات شخصی",
+        "پستانک و ملزومات"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_10_2",
+      "name": "شیردوش",
+      "parent_key": "b4_10",
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "ملزومات شخصی",
+        "شیردوش"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_10_3",
+      "name": "شورت آموزش",
+      "parent_key": "b4_10",
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "ملزومات شخصی",
+        "شورت آموزش"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_11",
+      "name": "غذاخوری",
+      "parent_key": null,
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "غذاخوری"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_11_1",
+      "name": "صندلی غذاخوری",
+      "parent_key": "b4_11",
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "غذاخوری",
+        "صندلی غذاخوری"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b4_11_2",
+      "name": "شیشه شیر، سرلاک، داروخوری",
+      "parent_key": "b4_11",
+      "mapped_root_id": "store.root.16",
+      "legacy_root_name": "اسباب بازی، کودک و نوزاد",
+      "source_path": [
+        "اسباب بازی، کودک و نوزاد",
+        "غذاخوری",
+        "شیشه شیر، سرلاک، داروخوری"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_1",
+      "name": "کالای اساسی و خوار و بار",
+      "parent_key": null,
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "کالای اساسی و خوار و بار"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_1_1",
+      "name": "نان",
+      "parent_key": "b5_1",
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "کالای اساسی و خوار و بار",
+        "نان"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_1_2",
+      "name": "برنج",
+      "parent_key": "b5_1",
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "کالای اساسی و خوار و بار",
+        "برنج"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_1_3",
+      "name": "روغن",
+      "parent_key": "b5_1",
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "کالای اساسی و خوار و بار",
+        "روغن"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_1_4",
+      "name": "قند",
+      "parent_key": "b5_1",
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "کالای اساسی و خوار و بار",
+        "قند"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_1_5",
+      "name": "شکر",
+      "parent_key": "b5_1",
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "کالای اساسی و خوار و بار",
+        "شکر"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_1_6",
+      "name": "سس",
+      "parent_key": "b5_1",
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "کالای اساسی و خوار و بار",
+        "سس"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_1_7",
+      "name": "رب و کنسرو گوجه",
+      "parent_key": "b5_1",
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "کالای اساسی و خوار و بار",
+        "رب و کنسرو گوجه"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_1_8",
+      "name": "خیارشور و ترشیجات",
+      "parent_key": "b5_1",
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "کالای اساسی و خوار و بار",
+        "خیارشور و ترشیجات"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_1_9",
+      "name": "آبلیمو، آبغوره و سرکه",
+      "parent_key": "b5_1",
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "کالای اساسی و خوار و بار",
+        "آبلیمو، آبغوره و سرکه"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_1_10",
+      "name": "ماکارونی، پاستا و رشته",
+      "parent_key": "b5_1",
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "کالای اساسی و خوار و بار",
+        "ماکارونی، پاستا و رشته"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_1_11",
+      "name": "زعفران، زرشک و تزئینات عذا",
+      "parent_key": "b5_1",
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "کالای اساسی و خوار و بار",
+        "زعفران، زرشک و تزئینات عذا"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_1_12",
+      "name": "حبوبات و سویا",
+      "parent_key": "b5_1",
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "کالای اساسی و خوار و بار",
+        "حبوبات و سویا"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_2",
+      "name": "صبحانه",
+      "parent_key": null,
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "صبحانه"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_2_1",
+      "name": "مربا",
+      "parent_key": "b5_2",
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "صبحانه",
+        "مربا"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_2_2",
+      "name": "عسل",
+      "parent_key": "b5_2",
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "صبحانه",
+        "عسل"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_2_3",
+      "name": "حلواشکری، ارده و کنجد",
+      "parent_key": "b5_2",
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "صبحانه",
+        "حلواشکری، ارده و کنجد"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_3",
+      "name": "مواد پروتئینی",
+      "parent_key": null,
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "مواد پروتئینی"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_3_1",
+      "name": "سوسیس و کالباس",
+      "parent_key": "b5_3",
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "مواد پروتئینی",
+        "سوسیس و کالباس"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_3_2",
+      "name": "گوشت گوسفندی",
+      "parent_key": "b5_3",
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "مواد پروتئینی",
+        "گوشت گوسفندی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_3_3",
+      "name": "گوشت مرغ",
+      "parent_key": "b5_3",
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "مواد پروتئینی",
+        "گوشت مرغ"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_3_4",
+      "name": "تخم مرغ",
+      "parent_key": "b5_3",
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "مواد پروتئینی",
+        "تخم مرغ"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_3_5",
+      "name": "گوشت گاو و گوساله",
+      "parent_key": "b5_3",
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "مواد پروتئینی",
+        "گوشت گاو و گوساله"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_3_6",
+      "name": "میگو",
+      "parent_key": "b5_3",
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "مواد پروتئینی",
+        "میگو"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_3_7",
+      "name": "ماهی",
+      "parent_key": "b5_3",
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "مواد پروتئینی",
+        "ماهی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_3_8",
+      "name": "تن ماهی",
+      "parent_key": "b5_3",
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "مواد پروتئینی",
+        "تن ماهی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_4",
+      "name": "لبنیات",
+      "parent_key": null,
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "لبنیات"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_4_1",
+      "name": "شیر",
+      "parent_key": "b5_4",
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "لبنیات",
+        "شیر"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_4_2",
+      "name": "ماست",
+      "parent_key": "b5_4",
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "لبنیات",
+        "ماست"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_4_3",
+      "name": "پنیر",
+      "parent_key": "b5_4",
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "لبنیات",
+        "پنیر"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_4_4",
+      "name": "خامه",
+      "parent_key": "b5_4",
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "لبنیات",
+        "خامه"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_5",
+      "name": "نوشیدنی ها",
+      "parent_key": null,
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "نوشیدنی ها"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_5_1",
+      "name": "چای",
+      "parent_key": "b5_5",
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "نوشیدنی ها",
+        "چای"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_5_2",
+      "name": "دمنوش",
+      "parent_key": "b5_5",
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "نوشیدنی ها",
+        "دمنوش"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_5_3",
+      "name": "قهوه",
+      "parent_key": "b5_5",
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "نوشیدنی ها",
+        "قهوه"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_5_4",
+      "name": "آب و آب معدنی",
+      "parent_key": "b5_5",
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "نوشیدنی ها",
+        "آب و آب معدنی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_5_5",
+      "name": "ماالشعیر",
+      "parent_key": "b5_5",
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "نوشیدنی ها",
+        "ماالشعیر"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_5_6",
+      "name": "نوشابه",
+      "parent_key": "b5_5",
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "نوشیدنی ها",
+        "نوشابه"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_5_7",
+      "name": "شربت آبمیوه",
+      "parent_key": "b5_5",
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "نوشیدنی ها",
+        "شربت آبمیوه"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_6",
+      "name": "میوه و سبزی",
+      "parent_key": null,
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "میوه و سبزی"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_7",
+      "name": "غذای آماده و نودل",
+      "parent_key": null,
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "غذای آماده و نودل"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_8",
+      "name": "فراوردی های منجمد",
+      "parent_key": null,
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "فراوردی های منجمد"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_9",
+      "name": "کنسرو و کمپوت",
+      "parent_key": null,
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "کنسرو و کمپوت"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_10",
+      "name": "تنقلات",
+      "parent_key": null,
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "تنقلات"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_10_1",
+      "name": "شکلات، تافی و آبنبات",
+      "parent_key": "b5_10",
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "تنقلات",
+        "شکلات، تافی و آبنبات"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_10_2",
+      "name": "بیسکوییت و ویفر",
+      "parent_key": "b5_10",
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "تنقلات",
+        "بیسکوییت و ویفر"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_10_3",
+      "name": "مغز طعم دار خشکبار",
+      "parent_key": "b5_10",
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "تنقلات",
+        "مغز طعم دار خشکبار"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_10_4",
+      "name": "کیک و کلوچه",
+      "parent_key": "b5_10",
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "تنقلات",
+        "کیک و کلوچه"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_10_5",
+      "name": "چیپس و پاپکورن",
+      "parent_key": "b5_10",
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "تنقلات",
+        "چیپس و پاپکورن"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_10_6",
+      "name": "پفک و اسنک",
+      "parent_key": "b5_10",
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "تنقلات",
+        "پفک و اسنک"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_10_7",
+      "name": "آدامس و خوشبوکنده",
+      "parent_key": "b5_10",
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "تنقلات",
+        "آدامس و خوشبوکنده"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b5_11",
+      "name": "خشکبار",
+      "parent_key": null,
+      "mapped_root_id": "store.root.15",
+      "legacy_root_name": "کالای عای سوپرمارکتی",
+      "source_path": [
+        "کالای عای سوپرمارکتی",
+        "خشکبار"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b6_1",
+      "name": "لوازم آرایشی",
+      "parent_key": null,
+      "mapped_root_id": "store.root.06",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "لوازم آرایشی"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b6_1_1",
+      "name": "کرم و مراقبت پوست",
+      "parent_key": "b6_1",
+      "mapped_root_id": "store.root.06",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "لوازم آرایشی",
+        "کرم و مراقبت پوست"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b6_1_2",
+      "name": "شامپو و مراقبت مو",
+      "parent_key": "b6_1",
+      "mapped_root_id": "store.root.06",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "لوازم آرایشی",
+        "شامپو و مراقبت مو"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b6_1_3",
+      "name": "بهداشت دهان و دندان",
+      "parent_key": "b6_1",
+      "mapped_root_id": "store.root.06",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "لوازم آرایشی",
+        "بهداشت دهان و دندان"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b6_1_4",
+      "name": "بهداشت و مراقبت بدن",
+      "parent_key": "b6_1",
+      "mapped_root_id": "store.root.06",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "لوازم آرایشی",
+        "بهداشت و مراقبت بدن"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b6_1_5",
+      "name": "ضد تعریق",
+      "parent_key": "b6_1",
+      "mapped_root_id": "store.root.06",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "لوازم آرایشی",
+        "ضد تعریق"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b6_2",
+      "name": "لوازم شخصی برقی",
+      "parent_key": null,
+      "mapped_root_id": "store.root.06",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "لوازم شخصی برقی"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b6_2_1",
+      "name": "ماشین اصلاح صورت",
+      "parent_key": "b6_2",
+      "mapped_root_id": "store.root.06",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "لوازم شخصی برقی",
+        "ماشین اصلاح صورت"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b6_2_2",
+      "name": "سشوار",
+      "parent_key": "b6_2",
+      "mapped_root_id": "store.root.06",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "لوازم شخصی برقی",
+        "سشوار"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b6_2_3",
+      "name": "اصلاح بدن آقایان",
+      "parent_key": "b6_2",
+      "mapped_root_id": "store.root.06",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "لوازم شخصی برقی",
+        "اصلاح بدن آقایان"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b6_2_4",
+      "name": "اصلاح بدن بانوان",
+      "parent_key": "b6_2",
+      "mapped_root_id": "store.root.06",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "لوازم شخصی برقی",
+        "اصلاح بدن بانوان"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b6_2_5",
+      "name": "اصلاح موی گوش ، بینی و ابرو",
+      "parent_key": "b6_2",
+      "mapped_root_id": "store.root.06",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "لوازم شخصی برقی",
+        "اصلاح موی گوش ، بینی و ابرو"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b6_2_6",
+      "name": "برس پاک سازی",
+      "parent_key": "b6_2",
+      "mapped_root_id": "store.root.06",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "لوازم شخصی برقی",
+        "برس پاک سازی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b6_2_7",
+      "name": "اتو مو و حالت دهنده",
+      "parent_key": "b6_2",
+      "mapped_root_id": "store.root.06",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "لوازم شخصی برقی",
+        "اتو مو و حالت دهنده"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b6_2_8",
+      "name": "بیگودی و قرکننده",
+      "parent_key": "b6_2",
+      "mapped_root_id": "store.root.06",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "لوازم شخصی برقی",
+        "بیگودی و قرکننده"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b6_2_9",
+      "name": "مسواک برقی",
+      "parent_key": "b6_2",
+      "mapped_root_id": "store.root.06",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "لوازم شخصی برقی",
+        "مسواک برقی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b6_2_10",
+      "name": "لیزر",
+      "parent_key": "b6_2",
+      "mapped_root_id": "store.root.06",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "لوازم شخصی برقی",
+        "لیزر"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b6_3",
+      "name": "ست هدیه",
+      "parent_key": null,
+      "mapped_root_id": "store.root.06",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "ست هدیه"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b6_4",
+      "name": "عطر ادکلن، اسپری و ست",
+      "parent_key": null,
+      "mapped_root_id": "store.root.06",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "عطر ادکلن، اسپری و ست"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b6_4_1",
+      "name": "مردانه",
+      "parent_key": "b6_4",
+      "mapped_root_id": "store.root.06",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "عطر ادکلن، اسپری و ست",
+        "مردانه"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b6_4_2",
+      "name": "زنانه",
+      "parent_key": "b6_4",
+      "mapped_root_id": "store.root.06",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "عطر ادکلن، اسپری و ست",
+        "زنانه"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b6_4_3",
+      "name": "جیبی",
+      "parent_key": "b6_4",
+      "mapped_root_id": "store.root.06",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "عطر ادکلن، اسپری و ست",
+        "جیبی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b6_4_4",
+      "name": "اسپری",
+      "parent_key": "b6_4",
+      "mapped_root_id": "store.root.06",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "عطر ادکلن، اسپری و ست",
+        "اسپری"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b6_5",
+      "name": "طلا، نقره و زیرآلات زنانه",
+      "parent_key": null,
+      "mapped_root_id": "store.root.08",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "طلا، نقره و زیرآلات زنانه"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": "برای انطباق با ریشه‌های سطح اول مشاهده‌شده در منوی ۲۰۲۶ به شاخه متناظر منتقل شده است."
+    },
+    {
+      "key": "b6_5_1",
+      "name": "زیرآلات نقره زنانه",
+      "parent_key": "b6_5",
+      "mapped_root_id": "store.root.08",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "طلا، نقره و زیرآلات زنانه",
+        "زیرآلات نقره زنانه"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b6_5_2",
+      "name": "زیورآلات طلا زنانه",
+      "parent_key": "b6_5",
+      "mapped_root_id": "store.root.08",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "طلا، نقره و زیرآلات زنانه",
+        "زیورآلات طلا زنانه"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b6_5_3",
+      "name": "حلقه انگشتر طلای زنانه",
+      "parent_key": "b6_5",
+      "mapped_root_id": "store.root.08",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "طلا، نقره و زیرآلات زنانه",
+        "حلقه انگشتر طلای زنانه"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b6_5_4",
+      "name": "دستبند طلا زنانه",
+      "parent_key": "b6_5",
+      "mapped_root_id": "store.root.08",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "طلا، نقره و زیرآلات زنانه",
+        "دستبند طلا زنانه"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b6_5_5",
+      "name": "گردنبد طلا زنانه",
+      "parent_key": "b6_5",
+      "mapped_root_id": "store.root.08",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "طلا، نقره و زیرآلات زنانه",
+        "گردنبد طلا زنانه"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b6_5_6",
+      "name": "گوشواره طلا زنانه",
+      "parent_key": "b6_5",
+      "mapped_root_id": "store.root.08",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "طلا، نقره و زیرآلات زنانه",
+        "گوشواره طلا زنانه"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b6_6",
+      "name": "زیورآلات نقره مردانه",
+      "parent_key": null,
+      "mapped_root_id": "store.root.08",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "زیورآلات نقره مردانه"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": "برای انطباق با ریشه‌های سطح اول مشاهده‌شده در منوی ۲۰۲۶ به شاخه متناظر منتقل شده است."
+    },
+    {
+      "key": "b6_7",
+      "name": "ابزار سلامت و طبی",
+      "parent_key": null,
+      "mapped_root_id": "store.root.10",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "ابزار سلامت و طبی"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": "برای انطباق با ریشه‌های سطح اول مشاهده‌شده در منوی ۲۰۲۶ به شاخه متناظر منتقل شده است."
+    },
+    {
+      "key": "b6_7_1",
+      "name": "مچبند و ساعت هوشمند",
+      "parent_key": "b6_7",
+      "mapped_root_id": "store.root.10",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "ابزار سلامت و طبی",
+        "مچبند و ساعت هوشمند"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b6_7_2",
+      "name": "ترازو",
+      "parent_key": "b6_7",
+      "mapped_root_id": "store.root.10",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "ابزار سلامت و طبی",
+        "ترازو"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b6_7_3",
+      "name": "کالای خواب و استراحت طبی",
+      "parent_key": "b6_7",
+      "mapped_root_id": "store.root.10",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "ابزار سلامت و طبی",
+        "کالای خواب و استراحت طبی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b6_7_4",
+      "name": "تست قند خون",
+      "parent_key": "b6_7",
+      "mapped_root_id": "store.root.10",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "ابزار سلامت و طبی",
+        "تست قند خون"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b6_7_5",
+      "name": "تب سنج",
+      "parent_key": "b6_7",
+      "mapped_root_id": "store.root.10",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "ابزار سلامت و طبی",
+        "تب سنج"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b6_7_6",
+      "name": "فشارسنج",
+      "parent_key": "b6_7",
+      "mapped_root_id": "store.root.10",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "ابزار سلامت و طبی",
+        "فشارسنج"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b6_7_7",
+      "name": "ابزار مراقبت پا",
+      "parent_key": "b6_7",
+      "mapped_root_id": "store.root.10",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "ابزار سلامت و طبی",
+        "ابزار مراقبت پا"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b6_7_8",
+      "name": "نمایشگر ضربان قلب",
+      "parent_key": "b6_7",
+      "mapped_root_id": "store.root.10",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "ابزار سلامت و طبی",
+        "نمایشگر ضربان قلب"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b6_7_9",
+      "name": "ماساژور",
+      "parent_key": "b6_7",
+      "mapped_root_id": "store.root.10",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "ابزار سلامت و طبی",
+        "ماساژور"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b6_7_10",
+      "name": "تشک و پتوی برقی",
+      "parent_key": "b6_7",
+      "mapped_root_id": "store.root.10",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "ابزار سلامت و طبی",
+        "تشک و پتوی برقی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b6_7_11",
+      "name": "ویلچر",
+      "parent_key": "b6_7",
+      "mapped_root_id": "store.root.10",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "ابزار سلامت و طبی",
+        "ویلچر"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b6_8_1",
+      "name": "آرایش چشم و ابرو",
+      "parent_key": null,
+      "mapped_root_id": "store.root.06",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "[والد بدون عنوان در منبع]",
+        "آرایش چشم و ابرو"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": true,
+      "mapping_note": null
+    },
+    {
+      "key": "b6_8_2",
+      "name": "آرایش لب",
+      "parent_key": null,
+      "mapped_root_id": "store.root.06",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "[والد بدون عنوان در منبع]",
+        "آرایش لب"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": true,
+      "mapping_note": null
+    },
+    {
+      "key": "b6_8_3",
+      "name": "آرایش صورت",
+      "parent_key": null,
+      "mapped_root_id": "store.root.06",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "[والد بدون عنوان در منبع]",
+        "آرایش صورت"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": true,
+      "mapping_note": null
+    },
+    {
+      "key": "b6_8_4",
+      "name": "مواد آرایش مو",
+      "parent_key": null,
+      "mapped_root_id": "store.root.06",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "[والد بدون عنوان در منبع]",
+        "مواد آرایش مو"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": true,
+      "mapping_note": null
+    },
+    {
+      "key": "b6_8_5",
+      "name": "سنگ پا ، بهداشت و زیبایی ناخن",
+      "parent_key": null,
+      "mapped_root_id": "store.root.06",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "[والد بدون عنوان در منبع]",
+        "سنگ پا ، بهداشت و زیبایی ناخن"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": true,
+      "mapping_note": null
+    },
+    {
+      "key": "b6_8_6",
+      "name": "تجهیزات جانبی آرایشی",
+      "parent_key": null,
+      "mapped_root_id": "store.root.06",
+      "legacy_root_name": "زیبایی و سلامت",
+      "source_path": [
+        "زیبایی و سلامت",
+        "[والد بدون عنوان در منبع]",
+        "تجهیزات جانبی آرایشی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": true,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_1",
+      "name": "صوتی و تصویری",
+      "parent_key": null,
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "صوتی و تصویری"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_1_1",
+      "name": "تلویزیون",
+      "parent_key": "b7_1",
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "صوتی و تصویری",
+        "تلویزیون"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_1_2",
+      "name": "سینمای خانگی و ساندبار",
+      "parent_key": "b7_1",
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "صوتی و تصویری",
+        "سینمای خانگی و ساندبار"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_1_3",
+      "name": "گیرنده دیجیتال تلویزیون",
+      "parent_key": "b7_1",
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "صوتی و تصویری",
+        "گیرنده دیجیتال تلویزیون"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_2",
+      "name": "دکوراتیو",
+      "parent_key": null,
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "دکوراتیو"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_2_1",
+      "name": "مبلمان خانگی",
+      "parent_key": "b7_2",
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "دکوراتیو",
+        "مبلمان خانگی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_2_2",
+      "name": "دکوراسیون اداری",
+      "parent_key": "b7_2",
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "دکوراتیو",
+        "دکوراسیون اداری"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_2_3",
+      "name": "آینه",
+      "parent_key": "b7_2",
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "دکوراتیو",
+        "آینه"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_2_4",
+      "name": "پرده",
+      "parent_key": "b7_2",
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "دکوراتیو",
+        "پرده"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_2_5",
+      "name": "تابلو",
+      "parent_key": "b7_2",
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "دکوراتیو",
+        "تابلو"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_2_6",
+      "name": "ساعت دیواری و رومیزی",
+      "parent_key": "b7_2",
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "دکوراتیو",
+        "ساعت دیواری و رومیزی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_2_7",
+      "name": "شمع، گل و گلدون",
+      "parent_key": "b7_2",
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "دکوراتیو",
+        "شمع، گل و گلدون"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_3",
+      "name": "فرش ماشینی، دستبافت ، تابلو",
+      "parent_key": null,
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "فرش ماشینی، دستبافت ، تابلو"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_4",
+      "name": "لوازم برقی خانگی",
+      "parent_key": null,
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "لوازم برقی خانگی"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_4_1",
+      "name": "یخچال و فریزر",
+      "parent_key": "b7_4",
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "لوازم برقی خانگی",
+        "یخچال و فریزر"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_4_2",
+      "name": "ماشین لباسشویی",
+      "parent_key": "b7_4",
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "لوازم برقی خانگی",
+        "ماشین لباسشویی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_4_3",
+      "name": "ماشین ظرفشویی",
+      "parent_key": "b7_4",
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "لوازم برقی خانگی",
+        "ماشین ظرفشویی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_4_4",
+      "name": "جاروبرقی",
+      "parent_key": "b7_4",
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "لوازم برقی خانگی",
+        "جاروبرقی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_4_5",
+      "name": "جارو شارژی",
+      "parent_key": "b7_4",
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "لوازم برقی خانگی",
+        "جارو شارژی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_4_6",
+      "name": "تلفن ، بیسیم و سناترال",
+      "parent_key": "b7_4",
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "لوازم برقی خانگی",
+        "تلفن ، بیسیم و سناترال"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_4_7",
+      "name": "کولر ، پنکه و تصفیه هوا",
+      "parent_key": "b7_4",
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "لوازم برقی خانگی",
+        "کولر ، پنکه و تصفیه هوا"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_4_8",
+      "name": "قهوه و چای ساز، آب میوه گیر",
+      "parent_key": "b7_4",
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "لوازم برقی خانگی",
+        "قهوه و چای ساز، آب میوه گیر"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_4_9",
+      "name": "ترازوی آشپرخانه",
+      "parent_key": "b7_4",
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "لوازم برقی خانگی",
+        "ترازوی آشپرخانه"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_4_10",
+      "name": "اتو بخاری پرسی",
+      "parent_key": "b7_4",
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "لوازم برقی خانگی",
+        "اتو بخاری پرسی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_5",
+      "name": "حیوانات خانگی، غذا و لوازم",
+      "parent_key": null,
+      "mapped_root_id": "store.root.17",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "حیوانات خانگی، غذا و لوازم"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": "برای انطباق با ریشه‌های سطح اول مشاهده‌شده در منوی ۲۰۲۶ به شاخه متناظر منتقل شده است."
+    },
+    {
+      "key": "b7_5_1",
+      "name": "آکواریوم، غذا و لوازم آبزیان",
+      "parent_key": "b7_5",
+      "mapped_root_id": "store.root.17",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "حیوانات خانگی، غذا و لوازم",
+        "آکواریوم، غذا و لوازم آبزیان"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_6",
+      "name": "سرو و پذیرایی",
+      "parent_key": null,
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "سرو و پذیرایی"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_6_1",
+      "name": "سرویس غذاخوری",
+      "parent_key": "b7_6",
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "سرو و پذیرایی",
+        "سرویس غذاخوری"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_6_2",
+      "name": "قاشق، چنگال و کارد",
+      "parent_key": "b7_6",
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "سرو و پذیرایی",
+        "قاشق، چنگال و کارد"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_6_3",
+      "name": "پارچ، بطری، لیوان وماگ",
+      "parent_key": "b7_6",
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "سرو و پذیرایی",
+        "پارچ، بطری، لیوان وماگ"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_6_4",
+      "name": "ظروف پذیرایی",
+      "parent_key": "b7_6",
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "سرو و پذیرایی",
+        "ظروف پذیرایی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_7",
+      "name": "نور و روشنایی",
+      "parent_key": null,
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "نور و روشنایی"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_7_1",
+      "name": "لامپ، چراغ و ریسه",
+      "parent_key": "b7_7",
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "نور و روشنایی",
+        "لامپ، چراغ و ریسه"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_7_2",
+      "name": "لوستر  چراغ تزیینی",
+      "parent_key": "b7_7",
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "نور و روشنایی",
+        "لوستر  چراغ تزیینی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_8",
+      "name": "آشپزخانه",
+      "parent_key": null,
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "آشپزخانه"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_8_1",
+      "name": "سوریس ظروف پخت و پز",
+      "parent_key": "b7_8",
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "آشپزخانه",
+        "سوریس ظروف پخت و پز"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_8_2",
+      "name": "فلاسک و کلمن",
+      "parent_key": "b7_8",
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "آشپزخانه",
+        "فلاسک و کلمن"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_8_3",
+      "name": "کتری، قوری، لوازم سرو چای",
+      "parent_key": "b7_8",
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "آشپزخانه",
+        "کتری، قوری، لوازم سرو چای"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_8_4",
+      "name": "ظروف یکبار مصرف",
+      "parent_key": "b7_8",
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "آشپزخانه",
+        "ظروف یکبار مصرف"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_9",
+      "name": "مواد شوینده",
+      "parent_key": null,
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "مواد شوینده"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_9_1",
+      "name": "شوینده ظروف",
+      "parent_key": "b7_9",
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "مواد شوینده",
+        "شوینده ظروف"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_9_2",
+      "name": "شوینده لباس",
+      "parent_key": "b7_9",
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "مواد شوینده",
+        "شوینده لباس"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_9_3",
+      "name": "تمیزکننده سطوح",
+      "parent_key": "b7_9",
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "مواد شوینده",
+        "تمیزکننده سطوح"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_10",
+      "name": "دستمال کاغذی",
+      "parent_key": null,
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "دستمال کاغذی"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_11",
+      "name": "ملحفه، سرویس، لوازم خواب",
+      "parent_key": null,
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "ملحفه، سرویس، لوازم خواب"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_12",
+      "name": "حوله و وسایل حمام",
+      "parent_key": null,
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "حوله و وسایل حمام"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_13",
+      "name": "پادری، کمد، لوازم اتاق خواب",
+      "parent_key": null,
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "پادری، کمد، لوازم اتاق خواب"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_14",
+      "name": "لوازم دستشویی و روشیی",
+      "parent_key": null,
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "لوازم دستشویی و روشیی"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_15",
+      "name": "فندک و لوازم جانبی",
+      "parent_key": null,
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "فندک و لوازم جانبی"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b7_16",
+      "name": "گل، خاک، کود و لوازن باغبانی",
+      "parent_key": null,
+      "mapped_root_id": "store.root.05",
+      "legacy_root_name": "خانه و آشپزخانه",
+      "source_path": [
+        "خانه و آشپزخانه",
+        "گل، خاک، کود و لوازن باغبانی"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_1",
+      "name": "کتاب و مجله",
+      "parent_key": null,
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "کتاب و مجله"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_1_1",
+      "name": "کتاب چاپی",
+      "parent_key": "b8_1",
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "کتاب و مجله",
+        "کتاب چاپی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_1_2",
+      "name": "مجلات خارجی و داخلی",
+      "parent_key": "b8_1",
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "کتاب و مجله",
+        "مجلات خارجی و داخلی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_2",
+      "name": "کتاب صوتی",
+      "parent_key": null,
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "کتاب صوتی"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_3",
+      "name": "محتوای آموزشی",
+      "parent_key": null,
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "محتوای آموزشی"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_3_1",
+      "name": "آموزش موسیقی",
+      "parent_key": "b8_3",
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "محتوای آموزشی",
+        "آموزش موسیقی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_3_2",
+      "name": "آموزش ورزش و سرگرمی",
+      "parent_key": "b8_3",
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "محتوای آموزشی",
+        "آموزش ورزش و سرگرمی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_3_3",
+      "name": "آموزش زبان",
+      "parent_key": "b8_3",
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "محتوای آموزشی",
+        "آموزش زبان"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_3_4",
+      "name": "آموزش نرم افزار و کامپیوتر",
+      "parent_key": "b8_3",
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "محتوای آموزشی",
+        "آموزش نرم افزار و کامپیوتر"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_4",
+      "name": "نرم افزار",
+      "parent_key": null,
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "نرم افزار"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_5",
+      "name": "بازی کنسول و کامپیوتر",
+      "parent_key": null,
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "بازی کنسول و کامپیوتر"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_6",
+      "name": "فیلم، سینمایی ، سریال و مستند",
+      "parent_key": null,
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "فیلم، سینمایی ، سریال و مستند"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_7",
+      "name": "آلبوم موسیقی",
+      "parent_key": null,
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "آلبوم موسیقی"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_8",
+      "name": "لوازم التحریر",
+      "parent_key": null,
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "لوازم التحریر"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_8_1",
+      "name": "لوازم اداری و اقلام مصرفی",
+      "parent_key": "b8_8",
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "لوازم التحریر",
+        "لوازم اداری و اقلام مصرفی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_8_2",
+      "name": "کیف، کوله پشتی و جامدادی",
+      "parent_key": "b8_8",
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "لوازم التحریر",
+        "کیف، کوله پشتی و جامدادی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_8_3",
+      "name": "چراغ مطالعه",
+      "parent_key": "b8_8",
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "لوازم التحریر",
+        "چراغ مطالعه"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_8_4",
+      "name": "کاغذ کادو، پاکت و کارت هدیه",
+      "parent_key": "b8_8",
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "لوازم التحریر",
+        "کاغذ کادو، پاکت و کارت هدیه"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_8_5",
+      "name": "نوش افزار",
+      "parent_key": "b8_8",
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "لوازم التحریر",
+        "نوش افزار"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_8_6",
+      "name": "دفتر و کاغذ",
+      "parent_key": "b8_8",
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "لوازم التحریر",
+        "دفتر و کاغذ"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_8_7",
+      "name": "خودکار و روان نویس",
+      "parent_key": "b8_8",
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "لوازم التحریر",
+        "خودکار و روان نویس"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_8_8",
+      "name": "ابزار نقاشی و رنگ آمیزی",
+      "parent_key": "b8_8",
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "لوازم التحریر",
+        "ابزار نقاشی و رنگ آمیزی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_8_9",
+      "name": "میز تحریر",
+      "parent_key": "b8_8",
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "لوازم التحریر",
+        "میز تحریر"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_8_10",
+      "name": "آلبوم عکس",
+      "parent_key": "b8_8",
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "لوازم التحریر",
+        "آلبوم عکس"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_8_11",
+      "name": "کاغذ چاپ و پرینتر",
+      "parent_key": "b8_8",
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "لوازم التحریر",
+        "کاغذ چاپ و پرینتر"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_8_12",
+      "name": "مداد و مداد رنگی",
+      "parent_key": "b8_8",
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "لوازم التحریر",
+        "مداد و مداد رنگی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_9",
+      "name": "آلان موسیقی",
+      "parent_key": null,
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "آلان موسیقی"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_9_1",
+      "name": "لوازم جانبی ادوات موسیقی",
+      "parent_key": "b8_9",
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "آلان موسیقی",
+        "لوازم جانبی ادوات موسیقی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_9_2",
+      "name": "گیتار",
+      "parent_key": "b8_9",
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "آلان موسیقی",
+        "گیتار"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_9_3",
+      "name": "کیبورد و ارگ",
+      "parent_key": "b8_9",
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "آلان موسیقی",
+        "کیبورد و ارگ"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_9_4",
+      "name": "پیانو دیحیتال",
+      "parent_key": "b8_9",
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "آلان موسیقی",
+        "پیانو دیحیتال"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_9_5",
+      "name": "دران، پرکاشن و دف",
+      "parent_key": "b8_9",
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "آلان موسیقی",
+        "دران، پرکاشن و دف"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_9_6",
+      "name": "تجهیزات استودیویی",
+      "parent_key": "b8_9",
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "آلان موسیقی",
+        "تجهیزات استودیویی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_9_7",
+      "name": "ویلون",
+      "parent_key": "b8_9",
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "آلان موسیقی",
+        "ویلون"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_9_8",
+      "name": "سازهای ایرانی",
+      "parent_key": "b8_9",
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "آلان موسیقی",
+        "سازهای ایرانی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_10",
+      "name": "فرش ماشینی، دستبافت، تابلو",
+      "parent_key": null,
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "فرش ماشینی، دستبافت، تابلو"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_10_1",
+      "name": "فرش ماشینی",
+      "parent_key": "b8_10",
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "فرش ماشینی، دستبافت، تابلو",
+        "فرش ماشینی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_10_2",
+      "name": "فرش دستباف",
+      "parent_key": "b8_10",
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "فرش ماشینی، دستبافت، تابلو",
+        "فرش دستباف"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_10_3",
+      "name": "تابلو فرش",
+      "parent_key": "b8_10",
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "فرش ماشینی، دستبافت، تابلو",
+        "تابلو فرش"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_11",
+      "name": "صنایع دستی",
+      "parent_key": null,
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "صنایع دستی"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_11_1",
+      "name": "کالاهای مسی",
+      "parent_key": "b8_11",
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "صنایع دستی",
+        "کالاهای مسی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_11_2",
+      "name": "سفال، سرامیک و چینی",
+      "parent_key": "b8_11",
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "صنایع دستی",
+        "سفال، سرامیک و چینی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_11_3",
+      "name": "کیف چرمی",
+      "parent_key": "b8_11",
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "صنایع دستی",
+        "کیف چرمی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_11_4",
+      "name": "ترمه ، قلمکار و دستبافت",
+      "parent_key": "b8_11",
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "صنایع دستی",
+        "ترمه ، قلمکار و دستبافت"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_11_5",
+      "name": "خاتم ، منبت، حصیری و چوبی",
+      "parent_key": "b8_11",
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "صنایع دستی",
+        "خاتم ، منبت، حصیری و چوبی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_11_6",
+      "name": "تابلو و ساعت",
+      "parent_key": "b8_11",
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "صنایع دستی",
+        "تابلو و ساعت"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_11_7",
+      "name": "میناکاری",
+      "parent_key": "b8_11",
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "صنایع دستی",
+        "میناکاری"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_11_8",
+      "name": "فیروزه کوبی",
+      "parent_key": "b8_11",
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "صنایع دستی",
+        "فیروزه کوبی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_11_9",
+      "name": "سوزن دوزی",
+      "parent_key": "b8_11",
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "صنایع دستی",
+        "سوزن دوزی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_11_10",
+      "name": "محصولات استخوانی",
+      "parent_key": "b8_11",
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "صنایع دستی",
+        "محصولات استخوانی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b8_11_11",
+      "name": "جعبه و دست سازه های هنری",
+      "parent_key": "b8_11",
+      "mapped_root_id": "store.root.12",
+      "legacy_root_name": "کتاب، لوازم تحریر و هنر",
+      "source_path": [
+        "کتاب، لوازم تحریر و هنر",
+        "صنایع دستی",
+        "جعبه و دست سازه های هنری"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b9_1",
+      "name": "پوشاک ورزشی مردانه",
+      "parent_key": null,
+      "mapped_root_id": "store.root.13",
+      "legacy_root_name": "ورزش و سفر",
+      "source_path": [
+        "ورزش و سفر",
+        "پوشاک ورزشی مردانه"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b9_2",
+      "name": "پوشاک ورزشی زنانه",
+      "parent_key": null,
+      "mapped_root_id": "store.root.13",
+      "legacy_root_name": "ورزش و سفر",
+      "source_path": [
+        "ورزش و سفر",
+        "پوشاک ورزشی زنانه"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b9_3",
+      "name": "کفش ورزشی مردانه",
+      "parent_key": null,
+      "mapped_root_id": "store.root.13",
+      "legacy_root_name": "ورزش و سفر",
+      "source_path": [
+        "ورزش و سفر",
+        "کفش ورزشی مردانه"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b9_4",
+      "name": "کفش ورزشی زنانه",
+      "parent_key": null,
+      "mapped_root_id": "store.root.13",
+      "legacy_root_name": "ورزش و سفر",
+      "source_path": [
+        "ورزش و سفر",
+        "کفش ورزشی زنانه"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b9_5",
+      "name": "پوشاک ورزشی پسرانه",
+      "parent_key": null,
+      "mapped_root_id": "store.root.13",
+      "legacy_root_name": "ورزش و سفر",
+      "source_path": [
+        "ورزش و سفر",
+        "پوشاک ورزشی پسرانه"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b9_6",
+      "name": "پوشاک ورزشی دخترانه",
+      "parent_key": null,
+      "mapped_root_id": "store.root.13",
+      "legacy_root_name": "ورزش و سفر",
+      "source_path": [
+        "ورزش و سفر",
+        "پوشاک ورزشی دخترانه"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b9_7",
+      "name": "کفش ورزشی پسرانه",
+      "parent_key": null,
+      "mapped_root_id": "store.root.13",
+      "legacy_root_name": "ورزش و سفر",
+      "source_path": [
+        "ورزش و سفر",
+        "کفش ورزشی پسرانه"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b9_8",
+      "name": "کفش ورزشی دخترانه",
+      "parent_key": null,
+      "mapped_root_id": "store.root.13",
+      "legacy_root_name": "ورزش و سفر",
+      "source_path": [
+        "ورزش و سفر",
+        "کفش ورزشی دخترانه"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b9_9",
+      "name": "تجهیزات سفر",
+      "parent_key": null,
+      "mapped_root_id": "store.root.13",
+      "legacy_root_name": "ورزش و سفر",
+      "source_path": [
+        "ورزش و سفر",
+        "تجهیزات سفر"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b9_9_1",
+      "name": "چمدان و ساک",
+      "parent_key": "b9_9",
+      "mapped_root_id": "store.root.13",
+      "legacy_root_name": "ورزش و سفر",
+      "source_path": [
+        "ورزش و سفر",
+        "تجهیزات سفر",
+        "چمدان و ساک"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b9_9_2",
+      "name": "کیف و کوله پشتی",
+      "parent_key": "b9_9",
+      "mapped_root_id": "store.root.13",
+      "legacy_root_name": "ورزش و سفر",
+      "source_path": [
+        "ورزش و سفر",
+        "تجهیزات سفر",
+        "کیف و کوله پشتی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b9_10",
+      "name": "دوچرخه",
+      "parent_key": null,
+      "mapped_root_id": "store.root.13",
+      "legacy_root_name": "ورزش و سفر",
+      "source_path": [
+        "ورزش و سفر",
+        "دوچرخه"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b9_10_1",
+      "name": "لوازم جانبی دوچرخه",
+      "parent_key": "b9_10",
+      "mapped_root_id": "store.root.13",
+      "legacy_root_name": "ورزش و سفر",
+      "source_path": [
+        "ورزش و سفر",
+        "دوچرخه",
+        "لوازم جانبی دوچرخه"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b9_11",
+      "name": "کوهنوردی و کمپینگ",
+      "parent_key": null,
+      "mapped_root_id": "store.root.13",
+      "legacy_root_name": "ورزش و سفر",
+      "source_path": [
+        "ورزش و سفر",
+        "کوهنوردی و کمپینگ"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b9_11_1",
+      "name": "کفش کوهنوردی",
+      "parent_key": "b9_11",
+      "mapped_root_id": "store.root.13",
+      "legacy_root_name": "ورزش و سفر",
+      "source_path": [
+        "ورزش و سفر",
+        "کوهنوردی و کمپینگ",
+        "کفش کوهنوردی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b9_11_2",
+      "name": "عصای کوهنوردی",
+      "parent_key": "b9_11",
+      "mapped_root_id": "store.root.13",
+      "legacy_root_name": "ورزش و سفر",
+      "source_path": [
+        "ورزش و سفر",
+        "کوهنوردی و کمپینگ",
+        "عصای کوهنوردی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b9_11_3",
+      "name": "چراغ قوه و چراغ پیشانی",
+      "parent_key": "b9_11",
+      "mapped_root_id": "store.root.13",
+      "legacy_root_name": "ورزش و سفر",
+      "source_path": [
+        "ورزش و سفر",
+        "کوهنوردی و کمپینگ",
+        "چراغ قوه و چراغ پیشانی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b9_11_4",
+      "name": "چافو و ابزار چندکاره",
+      "parent_key": "b9_11",
+      "mapped_root_id": "store.root.13",
+      "legacy_root_name": "ورزش و سفر",
+      "source_path": [
+        "ورزش و سفر",
+        "کوهنوردی و کمپینگ",
+        "چافو و ابزار چندکاره"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b9_11_5",
+      "name": "قمقمه و فلاسک",
+      "parent_key": "b9_11",
+      "mapped_root_id": "store.root.13",
+      "legacy_root_name": "ورزش و سفر",
+      "source_path": [
+        "ورزش و سفر",
+        "کوهنوردی و کمپینگ",
+        "قمقمه و فلاسک"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b9_11_6",
+      "name": "چادر",
+      "parent_key": "b9_11",
+      "mapped_root_id": "store.root.13",
+      "legacy_root_name": "ورزش و سفر",
+      "source_path": [
+        "ورزش و سفر",
+        "کوهنوردی و کمپینگ",
+        "چادر"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b9_11_7",
+      "name": "کیسه خواب",
+      "parent_key": "b9_11",
+      "mapped_root_id": "store.root.13",
+      "legacy_root_name": "ورزش و سفر",
+      "source_path": [
+        "ورزش و سفر",
+        "کوهنوردی و کمپینگ",
+        "کیسه خواب"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b9_11_8",
+      "name": "زیرانداز سفری",
+      "parent_key": "b9_11",
+      "mapped_root_id": "store.root.13",
+      "legacy_root_name": "ورزش و سفر",
+      "source_path": [
+        "ورزش و سفر",
+        "کوهنوردی و کمپینگ",
+        "زیرانداز سفری"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b9_12",
+      "name": "لوازم جانبی کوهنوردی و سفر",
+      "parent_key": null,
+      "mapped_root_id": "store.root.13",
+      "legacy_root_name": "ورزش و سفر",
+      "source_path": [
+        "ورزش و سفر",
+        "لوازم جانبی کوهنوردی و سفر"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b9_13",
+      "name": "چتر",
+      "parent_key": null,
+      "mapped_root_id": "store.root.13",
+      "legacy_root_name": "ورزش و سفر",
+      "source_path": [
+        "ورزش و سفر",
+        "چتر"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b9_14",
+      "name": "ساک ورزشی",
+      "parent_key": null,
+      "mapped_root_id": "store.root.13",
+      "legacy_root_name": "ورزش و سفر",
+      "source_path": [
+        "ورزش و سفر",
+        "ساک ورزشی"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b9_15",
+      "name": "قمقمه و شیکر",
+      "parent_key": null,
+      "mapped_root_id": "store.root.13",
+      "legacy_root_name": "ورزش و سفر",
+      "source_path": [
+        "ورزش و سفر",
+        "قمقمه و شیکر"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b9_16",
+      "name": "لوازم ورزشی",
+      "parent_key": null,
+      "mapped_root_id": "store.root.13",
+      "legacy_root_name": "ورزش و سفر",
+      "source_path": [
+        "ورزش و سفر",
+        "لوازم ورزشی"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b9_17",
+      "name": "ورزش های هوازی و بدنسازی",
+      "parent_key": null,
+      "mapped_root_id": "store.root.13",
+      "legacy_root_name": "ورزش و سفر",
+      "source_path": [
+        "ورزش و سفر",
+        "ورزش های هوازی و بدنسازی"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b9_17_1",
+      "name": "تجهیزات جانبی و ایروبیک و تناسب اندام",
+      "parent_key": "b9_17",
+      "mapped_root_id": "store.root.13",
+      "legacy_root_name": "ورزش و سفر",
+      "source_path": [
+        "ورزش و سفر",
+        "ورزش های هوازی و بدنسازی",
+        "تجهیزات جانبی و ایروبیک و تناسب اندام"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b9_17_2",
+      "name": "دمبل",
+      "parent_key": "b9_17",
+      "mapped_root_id": "store.root.13",
+      "legacy_root_name": "ورزش و سفر",
+      "source_path": [
+        "ورزش و سفر",
+        "ورزش های هوازی و بدنسازی",
+        "دمبل"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b9_17_3",
+      "name": "طناب",
+      "parent_key": "b9_17",
+      "mapped_root_id": "store.root.13",
+      "legacy_root_name": "ورزش و سفر",
+      "source_path": [
+        "ورزش و سفر",
+        "ورزش های هوازی و بدنسازی",
+        "طناب"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b9_17_4",
+      "name": "بارفیکس",
+      "parent_key": "b9_17",
+      "mapped_root_id": "store.root.13",
+      "legacy_root_name": "ورزش و سفر",
+      "source_path": [
+        "ورزش و سفر",
+        "ورزش های هوازی و بدنسازی",
+        "بارفیکس"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b9_17_5",
+      "name": "تردمیل",
+      "parent_key": "b9_17",
+      "mapped_root_id": "store.root.13",
+      "legacy_root_name": "ورزش و سفر",
+      "source_path": [
+        "ورزش و سفر",
+        "ورزش های هوازی و بدنسازی",
+        "تردمیل"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b9_17_6",
+      "name": "لوازم پوششی و محافظتی ورزشی",
+      "parent_key": "b9_17",
+      "mapped_root_id": "store.root.13",
+      "legacy_root_name": "ورزش و سفر",
+      "source_path": [
+        "ورزش و سفر",
+        "ورزش های هوازی و بدنسازی",
+        "لوازم پوششی و محافظتی ورزشی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b9_18",
+      "name": "ورزشی های توپی",
+      "parent_key": null,
+      "mapped_root_id": "store.root.13",
+      "legacy_root_name": "ورزش و سفر",
+      "source_path": [
+        "ورزش و سفر",
+        "ورزشی های توپی"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b9_18_1",
+      "name": "توپ",
+      "parent_key": "b9_18",
+      "mapped_root_id": "store.root.13",
+      "legacy_root_name": "ورزش و سفر",
+      "source_path": [
+        "ورزش و سفر",
+        "ورزشی های توپی",
+        "توپ"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b9_18_2",
+      "name": "راکت",
+      "parent_key": "b9_18",
+      "mapped_root_id": "store.root.13",
+      "legacy_root_name": "ورزش و سفر",
+      "source_path": [
+        "ورزش و سفر",
+        "ورزشی های توپی",
+        "راکت"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b9_19",
+      "name": "ورزشی های آّبی",
+      "parent_key": null,
+      "mapped_root_id": "store.root.13",
+      "legacy_root_name": "ورزش و سفر",
+      "source_path": [
+        "ورزش و سفر",
+        "ورزشی های آّبی"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b9_20",
+      "name": "ورزش های رزمی",
+      "parent_key": null,
+      "mapped_root_id": "store.root.13",
+      "legacy_root_name": "ورزش و سفر",
+      "source_path": [
+        "ورزش و سفر",
+        "ورزش های رزمی"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b9_21",
+      "name": "اسکوتر برقی",
+      "parent_key": null,
+      "mapped_root_id": "store.root.13",
+      "legacy_root_name": "ورزش و سفر",
+      "source_path": [
+        "ورزش و سفر",
+        "اسکوتر برقی"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b9_22",
+      "name": "اسکیت و اسکوتر",
+      "parent_key": null,
+      "mapped_root_id": "store.root.13",
+      "legacy_root_name": "ورزش و سفر",
+      "source_path": [
+        "ورزش و سفر",
+        "اسکیت و اسکوتر"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b10_1",
+      "name": "خوراکی های بومی و محلی",
+      "parent_key": null,
+      "mapped_root_id": "store.root.18",
+      "legacy_root_name": "محصولات بومی و محلی",
+      "source_path": [
+        "محصولات بومی و محلی",
+        "خوراکی های بومی و محلی"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b10_1_1",
+      "name": "حلوا شکری، ارده و کنجد",
+      "parent_key": "b10_1",
+      "mapped_root_id": "store.root.18",
+      "legacy_root_name": "محصولات بومی و محلی",
+      "source_path": [
+        "محصولات بومی و محلی",
+        "خوراکی های بومی و محلی",
+        "حلوا شکری، ارده و کنجد"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b10_1_2",
+      "name": "خرمای محلی",
+      "parent_key": "b10_1",
+      "mapped_root_id": "store.root.18",
+      "legacy_root_name": "محصولات بومی و محلی",
+      "source_path": [
+        "محصولات بومی و محلی",
+        "خوراکی های بومی و محلی",
+        "خرمای محلی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b10_1_3",
+      "name": "عسل محلی",
+      "parent_key": "b10_1",
+      "mapped_root_id": "store.root.18",
+      "legacy_root_name": "محصولات بومی و محلی",
+      "source_path": [
+        "محصولات بومی و محلی",
+        "خوراکی های بومی و محلی",
+        "عسل محلی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b10_1_4",
+      "name": "عرقیات و گلاب اصیل",
+      "parent_key": "b10_1",
+      "mapped_root_id": "store.root.18",
+      "legacy_root_name": "محصولات بومی و محلی",
+      "source_path": [
+        "محصولات بومی و محلی",
+        "خوراکی های بومی و محلی",
+        "عرقیات و گلاب اصیل"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b10_1_5",
+      "name": "ادویه و چاشنی محلی",
+      "parent_key": "b10_1",
+      "mapped_root_id": "store.root.18",
+      "legacy_root_name": "محصولات بومی و محلی",
+      "source_path": [
+        "محصولات بومی و محلی",
+        "خوراکی های بومی و محلی",
+        "ادویه و چاشنی محلی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b10_1_6",
+      "name": "چای محلی",
+      "parent_key": "b10_1",
+      "mapped_root_id": "store.root.18",
+      "legacy_root_name": "محصولات بومی و محلی",
+      "source_path": [
+        "محصولات بومی و محلی",
+        "خوراکی های بومی و محلی",
+        "چای محلی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b10_1_7",
+      "name": "زعفران، زرشک و تزئینات غذا",
+      "parent_key": "b10_1",
+      "mapped_root_id": "store.root.18",
+      "legacy_root_name": "محصولات بومی و محلی",
+      "source_path": [
+        "محصولات بومی و محلی",
+        "خوراکی های بومی و محلی",
+        "زعفران، زرشک و تزئینات غذا"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b10_1_8",
+      "name": "سبزی خشک محلی",
+      "parent_key": "b10_1",
+      "mapped_root_id": "store.root.18",
+      "legacy_root_name": "محصولات بومی و محلی",
+      "source_path": [
+        "محصولات بومی و محلی",
+        "خوراکی های بومی و محلی",
+        "سبزی خشک محلی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b10_1_9",
+      "name": "حبوبات و سویا محلی",
+      "parent_key": "b10_1",
+      "mapped_root_id": "store.root.18",
+      "legacy_root_name": "محصولات بومی و محلی",
+      "source_path": [
+        "محصولات بومی و محلی",
+        "خوراکی های بومی و محلی",
+        "حبوبات و سویا محلی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b10_1_10",
+      "name": "قند و نبات محلی",
+      "parent_key": "b10_1",
+      "mapped_root_id": "store.root.18",
+      "legacy_root_name": "محصولات بومی و محلی",
+      "source_path": [
+        "محصولات بومی و محلی",
+        "خوراکی های بومی و محلی",
+        "قند و نبات محلی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b10_1_11",
+      "name": "ماهی تازه",
+      "parent_key": "b10_1",
+      "mapped_root_id": "store.root.18",
+      "legacy_root_name": "محصولات بومی و محلی",
+      "source_path": [
+        "محصولات بومی و محلی",
+        "خوراکی های بومی و محلی",
+        "ماهی تازه"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b10_1_12",
+      "name": "روغن محلی",
+      "parent_key": "b10_1",
+      "mapped_root_id": "store.root.18",
+      "legacy_root_name": "محصولات بومی و محلی",
+      "source_path": [
+        "محصولات بومی و محلی",
+        "خوراکی های بومی و محلی",
+        "روغن محلی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b10_2",
+      "name": "خانه  و کاشانه بومی محلی",
+      "parent_key": null,
+      "mapped_root_id": "store.root.18",
+      "legacy_root_name": "محصولات بومی و محلی",
+      "source_path": [
+        "محصولات بومی و محلی",
+        "خانه  و کاشانه بومی محلی"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b10_3",
+      "name": "ظروف سنتی",
+      "parent_key": null,
+      "mapped_root_id": "store.root.18",
+      "legacy_root_name": "محصولات بومی و محلی",
+      "source_path": [
+        "محصولات بومی و محلی",
+        "ظروف سنتی"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b10_3_1",
+      "name": "کاسه و کاسه بشقاب سنتی",
+      "parent_key": "b10_3",
+      "mapped_root_id": "store.root.18",
+      "legacy_root_name": "محصولات بومی و محلی",
+      "source_path": [
+        "محصولات بومی و محلی",
+        "ظروف سنتی",
+        "کاسه و کاسه بشقاب سنتی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b10_3_2",
+      "name": "بشقاب سنتی",
+      "parent_key": "b10_3",
+      "mapped_root_id": "store.root.18",
+      "legacy_root_name": "محصولات بومی و محلی",
+      "source_path": [
+        "محصولات بومی و محلی",
+        "ظروف سنتی",
+        "بشقاب سنتی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b10_3_3",
+      "name": "پارچ سنتی",
+      "parent_key": "b10_3",
+      "mapped_root_id": "store.root.18",
+      "legacy_root_name": "محصولات بومی و محلی",
+      "source_path": [
+        "محصولات بومی و محلی",
+        "ظروف سنتی",
+        "پارچ سنتی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b10_3_4",
+      "name": "لیوان سنتی قندان سنتی",
+      "parent_key": "b10_3",
+      "mapped_root_id": "store.root.18",
+      "legacy_root_name": "محصولات بومی و محلی",
+      "source_path": [
+        "محصولات بومی و محلی",
+        "ظروف سنتی",
+        "لیوان سنتی قندان سنتی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b10_3_5",
+      "name": "دیگ و قابلمه سنتی",
+      "parent_key": "b10_3",
+      "mapped_root_id": "store.root.18",
+      "legacy_root_name": "محصولات بومی و محلی",
+      "source_path": [
+        "محصولات بومی و محلی",
+        "ظروف سنتی",
+        "دیگ و قابلمه سنتی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b10_3_6",
+      "name": "شکلات خوری دست ساز",
+      "parent_key": "b10_3",
+      "mapped_root_id": "store.root.18",
+      "legacy_root_name": "محصولات بومی و محلی",
+      "source_path": [
+        "محصولات بومی و محلی",
+        "ظروف سنتی",
+        "شکلات خوری دست ساز"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b10_4",
+      "name": "ابزار آشپزخانه سنتی",
+      "parent_key": null,
+      "mapped_root_id": "store.root.18",
+      "legacy_root_name": "محصولات بومی و محلی",
+      "source_path": [
+        "محصولات بومی و محلی",
+        "ابزار آشپزخانه سنتی"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b10_4_1",
+      "name": "دیس و سیینی سنتی",
+      "parent_key": "b10_4",
+      "mapped_root_id": "store.root.18",
+      "legacy_root_name": "محصولات بومی و محلی",
+      "source_path": [
+        "محصولات بومی و محلی",
+        "ابزار آشپزخانه سنتی",
+        "دیس و سیینی سنتی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b10_4_2",
+      "name": "تخته سرو سنتی",
+      "parent_key": "b10_4",
+      "mapped_root_id": "store.root.18",
+      "legacy_root_name": "محصولات بومی و محلی",
+      "source_path": [
+        "محصولات بومی و محلی",
+        "ابزار آشپزخانه سنتی",
+        "تخته سرو سنتی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b10_4_3",
+      "name": "سبد دستبافت سنتی",
+      "parent_key": "b10_4",
+      "mapped_root_id": "store.root.18",
+      "legacy_root_name": "محصولات بومی و محلی",
+      "source_path": [
+        "محصولات بومی و محلی",
+        "ابزار آشپزخانه سنتی",
+        "سبد دستبافت سنتی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b10_5",
+      "name": "دکوراتیو سنتی",
+      "parent_key": null,
+      "mapped_root_id": "store.root.18",
+      "legacy_root_name": "محصولات بومی و محلی",
+      "source_path": [
+        "محصولات بومی و محلی",
+        "دکوراتیو سنتی"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b10_5_1",
+      "name": "آویز سرپرده سنتی",
+      "parent_key": "b10_5",
+      "mapped_root_id": "store.root.18",
+      "legacy_root_name": "محصولات بومی و محلی",
+      "source_path": [
+        "محصولات بومی و محلی",
+        "دکوراتیو سنتی",
+        "آویز سرپرده سنتی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b10_5_2",
+      "name": "کیس و کاور های سنتی",
+      "parent_key": "b10_5",
+      "mapped_root_id": "store.root.18",
+      "legacy_root_name": "محصولات بومی و محلی",
+      "source_path": [
+        "محصولات بومی و محلی",
+        "دکوراتیو سنتی",
+        "کیس و کاور های سنتی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b10_5_3",
+      "name": "گلدان سنتی",
+      "parent_key": "b10_5",
+      "mapped_root_id": "store.root.18",
+      "legacy_root_name": "محصولات بومی و محلی",
+      "source_path": [
+        "محصولات بومی و محلی",
+        "دکوراتیو سنتی",
+        "گلدان سنتی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b10_5_4",
+      "name": "مجسمه سنتی",
+      "parent_key": "b10_5",
+      "mapped_root_id": "store.root.18",
+      "legacy_root_name": "محصولات بومی و محلی",
+      "source_path": [
+        "محصولات بومی و محلی",
+        "دکوراتیو سنتی",
+        "مجسمه سنتی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b10_5_5",
+      "name": "چراغ خواب و آباژور",
+      "parent_key": "b10_5",
+      "mapped_root_id": "store.root.18",
+      "legacy_root_name": "محصولات بومی و محلی",
+      "source_path": [
+        "محصولات بومی و محلی",
+        "دکوراتیو سنتی",
+        "چراغ خواب و آباژور"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b10_6",
+      "name": "خواب و حمام",
+      "parent_key": null,
+      "mapped_root_id": "store.root.18",
+      "legacy_root_name": "محصولات بومی و محلی",
+      "source_path": [
+        "محصولات بومی و محلی",
+        "خواب و حمام"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b10_6_1",
+      "name": "کوسن سنتی",
+      "parent_key": "b10_6",
+      "mapped_root_id": "store.root.18",
+      "legacy_root_name": "محصولات بومی و محلی",
+      "source_path": [
+        "محصولات بومی و محلی",
+        "خواب و حمام",
+        "کوسن سنتی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b10_7",
+      "name": "انواع قالی و قالیچه",
+      "parent_key": null,
+      "mapped_root_id": "store.root.18",
+      "legacy_root_name": "محصولات بومی و محلی",
+      "source_path": [
+        "محصولات بومی و محلی",
+        "انواع قالی و قالیچه"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b10_7_1",
+      "name": "گلیم",
+      "parent_key": "b10_7",
+      "mapped_root_id": "store.root.18",
+      "legacy_root_name": "محصولات بومی و محلی",
+      "source_path": [
+        "محصولات بومی و محلی",
+        "انواع قالی و قالیچه",
+        "گلیم"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b10_8",
+      "name": "پوشیدنی های بومی محلی",
+      "parent_key": null,
+      "mapped_root_id": "store.root.18",
+      "legacy_root_name": "محصولات بومی و محلی",
+      "source_path": [
+        "محصولات بومی و محلی",
+        "پوشیدنی های بومی محلی"
+      ],
+      "depth": 1,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b10_8_1",
+      "name": "پوشاک بومی و محلی",
+      "parent_key": "b10_8",
+      "mapped_root_id": "store.root.18",
+      "legacy_root_name": "محصولات بومی و محلی",
+      "source_path": [
+        "محصولات بومی و محلی",
+        "پوشیدنی های بومی محلی",
+        "پوشاک بومی و محلی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    },
+    {
+      "key": "b10_8_2",
+      "name": "اکسسوری بومی و محلی",
+      "parent_key": "b10_8",
+      "mapped_root_id": "store.root.18",
+      "legacy_root_name": "محصولات بومی و محلی",
+      "source_path": [
+        "محصولات بومی و محلی",
+        "پوشیدنی های بومی محلی",
+        "اکسسوری بومی و محلی"
+      ],
+      "depth": 2,
+      "inherited_from_unlabelled_parent": false,
+      "mapping_note": null
+    }
+  ]
+}
