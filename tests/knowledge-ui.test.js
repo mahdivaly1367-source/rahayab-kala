@@ -9,7 +9,8 @@ const root = path.resolve(__dirname, '..');
 const html = fs.readFileSync(path.join(root, 'public', 'index.html'), 'utf8');
 const js = fs.readFileSync(path.join(root, 'public', 'knowledge-explorer.js'), 'utf8');
 const css = fs.readFileSync(path.join(root, 'public', 'knowledge-explorer.css'), 'utf8');
-const graph = require('../data/knowledge/knowledge-graph-fa.json');
+const { getGraph } = require('../src/knowledge/knowledge-service');
+const graph = getGraph();
 
 test('homepage opens with live search and a graphical topic explorer', () => {
   const liveSearchIndex = html.indexOf('<section class="hero">');
@@ -33,45 +34,38 @@ test('graph explorer loads the versioned knowledge graph and semantic search', (
   assert.match(js, /topic_contains/);
 });
 
-test('the first layer contains 13 broad topics rather than narrow products or vehicles', () => {
-  const topics = graph.nodes.filter(node => node.node_type === 'topic')
-    .sort((a, b) => a.display_order - b.display_order);
-  assert.equal(topics.length, 13);
-  assert.equal(topics[0].label, 'فناوری و ارتباطات');
-  assert.ok(topics.some(node => node.label === 'خانه و زندگی'));
-  assert.ok(topics.some(node => node.label === 'ابزار، صنعت و ساخت'));
-  assert.ok(topics.some(node => node.label === 'کشاورزی و فضای سبز'));
-  assert.ok(!topics.some(node => node.label === 'موتورسیکلت'));
-  assert.ok(!topics.some(node => node.label === 'موتور'));
+test('the main navigator is rooted in Digikala store categories, not editorial topics', () => {
+  assert.match(html, /درخت دسته‌بندی دیجی‌کالا؛ از بالا به پایین/);
+  assert.match(html, /دسته‌های سطح اول دیجی‌کالا/);
+  assert.match(html, /درخت عمودی دسته‌بندی‌های دیجی‌کالا/);
+  const root = graph.nodes.find(node => node.id === 'store.root.all');
+  assert.ok(root);
+  const top = graph.relations.filter(edge => edge.type === 'child_of' && edge.target === root.id);
+  assert.equal(top.length, 18);
 });
 
-test('vehicles and motorcycles appear only under the broader mobility topic', () => {
-  const topics = graph.nodes.filter(node => node.node_type === 'topic');
-  const mobility = topics.find(node => node.id === 'topic.mobility');
-  assert.ok(mobility);
-  assert.ok(graph.relations.some(edge =>
-    edge.type === 'topic_contains' &&
-    edge.source === mobility.id &&
-    edge.target === 'store.root.09'
-  ));
+test('automotive and motorcycle categories are branches of the observed vehicle root', () => {
+  const vehicleRoot = graph.nodes.find(node => node.id === 'store.root.09');
+  assert.ok(vehicleRoot);
   const motorcycle = graph.nodes.find(node =>
-    node.axis === 'store_taxonomy' && node.label === 'موتورسیکلت'
+    node.axis === 'store_taxonomy' && node.label === 'موتور سیکلت' &&
+    node.taxonomy_origin === 'community_legacy_snapshot'
   );
   assert.ok(motorcycle);
   assert.ok(graph.relations.some(edge =>
-    edge.type === 'child_of' &&
-    edge.source === motorcycle.id &&
-    edge.target === 'store.root.09'
+    edge.type === 'child_of' && edge.source === motorcycle.id && edge.target === vehicleRoot.id
   ));
 });
 
-test('topic layer is clearly documented as editorial rather than official store taxonomy', () => {
-  assert.match(graph.topic_layer_policy, /دسته‌بندی رسمی دیجی‌کالا نیستند/);
-  assert.match(html, /گروه‌بندی پیشنهادی راه‌یاب/);
-  assert.match(html, /دسته‌بندی رسمی دیجی‌کالا نیستند/);
+test('historical community categories are explicitly marked and documented as unverified', () => {
+  assert.match(html, /مرجع تاریخی؛ تأیید جاری نشده/);
+  assert.match(html, /GPL-3\.0/);
+  const legacy = graph.nodes.find(node => node.taxonomy_origin === 'community_legacy_snapshot');
+  assert.ok(legacy);
+  assert.equal(legacy.evidence_status, 'legacy_reference_unverified');
 });
 
-test('topic tree traverses the different knowledge axes without a flat axis menu', () => {
+test('the explorer retains semantic concept traversal alongside the category tree', () => {
   for (const axis of ['nature', 'system', 'application', 'technical_feature', 'store_taxonomy']) {
     assert.ok(js.includes("node.axis === '" + axis + "'"), 'missing traversal for axis: ' + axis);
   }
@@ -80,11 +74,14 @@ test('topic tree traverses the different knowledge axes without a flat axis menu
   assert.match(js, /function focusNode\(node\)/);
 });
 
-test('horizontal right-to-left graph supports expansion, focus, pan and zoom', () => {
+test('top-down category tree supports expansion, focus, pan and zoom', () => {
   assert.match(js, /kg-svg-link/);
   assert.match(js, /kg-svg-node/);
   assert.match(js, /expanded\.has/);
   assert.match(js, /function zoomBy/);
+  assert.match(js, /verticalGap = 168/);
+  assert.match(js, /const startY = entry.y \+ layout.nodeHeight/);
+  assert.match(js, /const endY = child.y/);
   assert.match(js, /pointerdown/);
   assert.match(js, /scrollLeft/);
   assert.match(html, /id="kgZoomIn"/);
@@ -139,7 +136,7 @@ test('graph inspector loads product photos through the local image proxy', () =>
 });
 
 test('graph nodes and Persian labels use the corrected spacious card layout', () => {
-  assert.match(js, /const nodeWidth = 308/);
+  assert.match(js, /const nodeWidth = 260/);
   assert.match(js, /const nodeHeight = 112/);
   assert.match(js, /class: 'kg-node-image'/);
   assert.match(css, /\.kg-svg-label\{[^}]*font-size:13px/);
