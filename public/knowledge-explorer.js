@@ -471,8 +471,10 @@ async function initKnowledgeExplorer() {
     group.appendChild(labelText);
 
     const childCount = relationChildren(node).length;
-    const baseSubText = childCount ? childCount + ' زیرشاخه'
-      : isProduct(node) ? 'رکورد پژوهشی' : (typeLabels[node.node_type] || 'گره مفهومی');
+    const baseSubText = node.node_type === 'store_category'
+      ? (node.category_level_label || 'دسته کالا') + (childCount ? ' · ' + childCount + ' زیرشاخه' : '')
+      : childCount ? childCount + ' زیرشاخه'
+        : isProduct(node) ? 'رکورد پژوهشی' : (typeLabels[node.node_type] || 'گره مفهومی');
     const subText = node.evidence_status === 'legacy_reference_unverified'
       ? 'مرجع تاریخی · تأییدنشده' + (childCount ? ' · ' + childCount + ' زیرشاخه' : '')
       : baseSubText;
@@ -572,7 +574,9 @@ async function initKnowledgeExplorer() {
 
     function describeSelection(node) {
     selectedNodeId = node.id;
-    $('kgInspectorType').textContent = typeLabels[node.node_type] || labels[node.axis] || 'گره دانش';
+    $('kgInspectorType').textContent = node.node_type === 'store_category' && node.category_level_label
+      ? node.category_level_label
+      : typeLabels[node.node_type] || labels[node.axis] || 'گره دانش';
     $('kgInspectorTitle').textContent = node.label;
     $('kgInspectorDescription').textContent =
       node.description || node.interpretation || 'برای این گره توضیح تفصیلی ثبت نشده است.';
@@ -583,7 +587,9 @@ async function initKnowledgeExplorer() {
     if (status) addBadge(badges, statusLabels[status] || status,
       ['needs_store_evidence','legacy_reference_unverified'].includes(status) ? 'caution' : 'positive');
     if (node.taxonomy_origin) addBadge(badges, 'منبع: مرجع تاریخی جامعه‌محور', 'caution');
-    if (node.source_path && node.source_path.length) addBadge(badges, 'مسیر ثبت‌شده: ' + node.source_path.join(' ← '), 'caution');
+    if (node.source_label && node.source_label !== node.label) addBadge(badges, 'نام ثبت‌شده در منبع: ' + node.source_label);
+    if (node.naming_standard_version) addBadge(badges, 'استاندارد نام‌گذاری فارسی راه‌یاب · نسخه ' + node.naming_standard_version);
+    if (node.source_path && node.source_path.length) addBadge(badges, 'مسیر ثبت‌شده در مرجع: ' + node.source_path.join(' ← '), 'caution');
     if (node.mapping_note) addBadge(badges, node.mapping_note, 'caution');
     if (isProduct(node)) {
       addBadge(badges, 'موجودی: بررسی‌نشده', 'caution');
@@ -599,6 +605,28 @@ async function initKnowledgeExplorer() {
 
     const relationHost = $('kgInspectorRelations');
     relationHost.replaceChildren();
+    if (Array.isArray(node.category_path) && node.category_path.length) {
+      const breadcrumb = make('div', 'kg-category-breadcrumb');
+      breadcrumb.appendChild(make('strong', '', 'مسیر دسته‌بندی'));
+      const trail = make('div', 'kg-breadcrumb-trail');
+      node.category_path.forEach((crumb, index) => {
+        if (index) trail.appendChild(make('span', 'kg-breadcrumb-separator', '›'));
+        const button = make('button', 'kg-breadcrumb-item', crumb.label);
+        button.type = 'button';
+        if (crumb.id === node.id) {
+          button.classList.add('current');
+          button.disabled = true;
+        } else {
+          button.addEventListener('click', () => {
+            const parent = nodeMap.get(crumb.id);
+            if (parent) focusNode(parent);
+          });
+        }
+        trail.appendChild(button);
+      });
+      breadcrumb.appendChild(trail);
+      relationHost.appendChild(breadcrumb);
+    }
     const incident = graph.relations.filter(edge =>
       (edge.source === node.id || edge.target === node.id) && edge.type !== 'has_evidence'
     );
@@ -721,14 +749,14 @@ async function initKnowledgeExplorer() {
       host.replaceChildren();
       host.hidden = false;
       host.appendChild(make('div', 'kg-search-heading',
-        'مفاهیم نزدیک به «' + query + '» · ' + payload.total + ' نتیجه'));
+        'دسته‌ها و مفاهیم نزدیک به «' + query + '» · ' + payload.total + ' نتیجه'));
       const list = make('div', 'kg-search-hits');
       payload.results.slice(0, 18).forEach(hit => {
         const button = make('button', 'kg-search-hit');
         button.type = 'button';
         button.append(
-          make('strong', '', hit.label),
-          make('small', '', labels[hit.axis] || typeLabels[hit.node_type] || hit.node_type)
+          make('strong', '', hit.canonical_label || hit.label),
+          make('small', '', hit.category_path_label || hit.source_label || labels[hit.axis] || typeLabels[hit.node_type] || hit.node_type)
         );
         button.addEventListener('click', () => {
           const node = nodeMap.get(hit.node_id);
