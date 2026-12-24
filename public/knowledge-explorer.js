@@ -786,7 +786,7 @@ async function initKnowledgeExplorer() {
     nodeMap = new Map(graph.nodes.map(node => [node.id, node]));
 
     $('kgVersion').textContent = 'درخت دسته‌بندی ' + graph.graph_version;
-    const rootCount = graph.nodes.filter(node => /^store\\.root\\.\\d{2}$/.test(node.id)).length;
+    const rootCount = graph.nodes.filter(node => node.id.startsWith('store.root.') && node.id !== 'store.root.all').length;
     const categoryCount = graph.nodes.filter(node => node.node_type === 'store_category' && node.id !== 'store.root.all').length;
     const legacyCount = graph.nodes.filter(node => node.taxonomy_origin === 'community_legacy_snapshot').length;
     $('kgCounts').textContent =
