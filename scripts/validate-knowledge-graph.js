@@ -97,6 +97,19 @@ for (const root of officialRoots) {
     fail('Top-level category is not attached to the navigation root: ' + root.id);
   }
 }
+const namingStandard = graph.naming_standard;
+if (!namingStandard || namingStandard.version !== '0.1.0') fail('Missing or unsupported Persian category naming standard.');
+for (const node of nodes.values()) {
+  if (node.node_type !== 'store_category') continue;
+  if (!node.canonical_label || node.canonical_label !== node.label) fail('Store category is missing its canonical display label: ' + node.id);
+  if (node.naming_standard_version !== '0.1.0') fail('Store category is missing naming standard version: ' + node.id);
+  if (!Array.isArray(node.category_path)) fail('Store category is missing category_path: ' + node.id);
+  if (node.category_path.length && node.category_path[node.category_path.length - 1].id !== node.id) {
+    fail('Category breadcrumb must end at the selected category: ' + node.id);
+  }
+  if (node.aliases != null && !Array.isArray(node.aliases)) fail('Category aliases must be an array: ' + node.id);
+}
+
 for (const node of nodes.values()) {
   if (node.taxonomy_origin === 'community_legacy_snapshot' && node.evidence_status !== 'legacy_reference_unverified') {
     fail('Legacy imported category is not explicitly marked unverified: ' + node.id);
