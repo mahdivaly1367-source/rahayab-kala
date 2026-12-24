@@ -156,3 +156,11 @@
  .kg-photo-title{font-size:10px}
 }
 @media(max-width:360px){.kg-inspector-links,.kg-gallery-grid{grid-template-columns:1fr}}
+
+/* Top-down Digikala category hierarchy */
+.kg-svg-node.legacy .kg-svg-card{fill:#fffaf0;stroke:#d9bd82;stroke-dasharray:5 3}
+.kg-svg-node.legacy .kg-svg-label{fill:#6b5630}
+.kg-svg-node.synthetic .kg-svg-card{fill:#fff1f3;stroke:#e66a7d;stroke-width:2}
+.kg-svg-node.synthetic .kg-svg-label{fill:#a6293c;font-weight:900}
+.kg-svg-link{stroke:url(#kgLineGradient);stroke-width:2.1}
+.kg-graph-viewport{overscroll-behavior:contain}
