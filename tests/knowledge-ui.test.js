@@ -94,7 +94,7 @@ test('top-down category tree supports expansion, focus, pan and zoom', () => {
   assert.match(js, /kg-svg-node/);
   assert.match(js, /expanded\.has/);
   assert.match(js, /function zoomBy/);
-  assert.match(js, /verticalGap = 168/);
+  assert.match(js, /verticalGap = 196/);
   assert.match(js, /const startY = entry.y \+ layout.nodeHeight/);
   assert.match(js, /const endY = child.y/);
   assert.match(js, /pointerdown/);
@@ -151,21 +151,33 @@ test('graph inspector loads product photos through the local image proxy', () =>
 });
 
 test('graph nodes and Persian labels use the corrected spacious card layout', () => {
-  assert.match(js, /const nodeWidth = 260/);
-  assert.match(js, /const nodeHeight = 112/);
+  assert.match(js, /const nodeWidth = 320/);
+  assert.match(js, /const nodeHeight = 150/);
   assert.match(js, /class: 'kg-node-image'/);
-  assert.match(css, /\.kg-svg-label\{[^}]*font-size:13px/);
+  assert.match(css, /#kgGraph \.kg-svg-label\{[^}]*font-size:15px/);
   assert.match(css, /\.kg-inspector h3\{[^}]*font-size:17px/);
   assert.match(css, /@media\(max-width:600px\)/);
 });
 
 test('long Persian and Latin names are wrapped within graph nodes and cards', () => {
-  assert.match(js, /function wrapLabel\(label, maxChars = 17, maxLines = 3\)/);
+  assert.match(js, /function wrapLabel\(label, maxChars = 21, maxLines = 3\)/);
   assert.match(js, /const labelStartY/);
-  assert.match(js, /nodeHeight = 112/);
+  assert.match(js, /nodeHeight = 150/);
   assert.match(css, /overflow-wrap:anywhere/);
   assert.match(css, /\.kg-inspector-link span,.kg-inspector-link small/);
   assert.match(html, /\.producttitle,.meta,.tag/);
+});
+
+
+test('Persian graph labels are right-aligned inside each card and never positioned outside the box', () => {
+  assert.equal((js.match(/'text-anchor': 'start'/g) || []).length, 2);
+  assert.match(js, /direction: 'rtl'/);
+  assert.match(js, /wrapLabel\(subText, 28, 2\)/);
+  assert.match(js, /x: layout\.nodeWidth - 24/);
+  assert.match(js, /x: layout\.nodeWidth - 16/);
+  assert.match(css, /unicode-bidi:plaintext/);
+  assert.match(css, /#kgGraph \.kg-svg-label\{[^}]*font-size:15px/);
+  assert.match(css, /#kgGraph \.kg-svg-subtitle\{[^}]*font-size:11\.5px/);
 });
 
 test('only approved Affilio media and product-specific links can be used for commission tracking', () => {
