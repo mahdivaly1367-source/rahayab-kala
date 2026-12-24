@@ -117,7 +117,7 @@ test('the entire site uses a consistent, readable Persian typography system', ()
   assert.ok(typography.includes('.producttitle{font-size:14px'));
   assert.ok(typography.includes('.kg-inspector p{font-size:14px'));
   assert.ok(typography.includes('@media(max-width:600px)'));
-});;
+});
 
 test('homepage does not launch a motor search automatically', () => {
   assert.doesNotMatch(html, /id="query"[^>]*value="موتور"/);
