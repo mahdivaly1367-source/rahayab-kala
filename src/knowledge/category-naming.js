@@ -71,8 +71,10 @@ function getCategoryNaming(nodeId, sourceLabel, existingAliases = []) {
   return {
     source_label: original,
     canonical_label: canonical,
-    aliases: [...new Set(aliases.map(value => String(value || '').trim()).filter(Boolean)
-      .filter(value => normalizeSearchText(value) !== normalizeSearchText(canonical))],
+    aliases: [...new Set(
+      aliases.map(value => String(value || '').trim()).filter(Boolean)
+        .filter(value => normalizeSearchText(value) !== normalizeSearchText(canonical))
+    )],
     standard_id: standard.standard_id,
     standard_version: standard.version
   };
