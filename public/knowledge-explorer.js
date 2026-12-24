@@ -2,7 +2,7 @@
 
 /*
  * Rahayab Kala Graph Explorer
- * Interactive, right-to-left horizontal concept graph inspired by visual query exploration.
+ * Interactive top-down store category tree with a secondary semantic knowledge graph.
  * The data source is the versioned knowledge graph served by the local application.
  */
 async function initKnowledgeExplorer() {
@@ -471,8 +471,11 @@ async function initKnowledgeExplorer() {
     group.appendChild(labelText);
 
     const childCount = relationChildren(node).length;
-    const subText = childCount ? childCount + ' شاخه مرتبط'
+    const baseSubText = childCount ? childCount + ' زیرشاخه'
       : isProduct(node) ? 'رکورد پژوهشی' : (typeLabels[node.node_type] || 'گره مفهومی');
+    const subText = node.evidence_status === 'legacy_reference_unverified'
+      ? 'مرجع تاریخی · تأییدنشده' + (childCount ? ' · ' + childCount + ' زیرشاخه' : '')
+      : baseSubText;
     group.appendChild(svg('text', {
       class: 'kg-svg-subtitle',
       x: layout.nodeWidth - 15,
