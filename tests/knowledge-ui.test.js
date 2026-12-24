@@ -48,7 +48,7 @@ test('automotive and motorcycle categories are branches of the observed vehicle 
   const vehicleRoot = graph.nodes.find(node => node.id === 'store.root.09');
   assert.ok(vehicleRoot);
   const motorcycle = graph.nodes.find(node =>
-    node.axis === 'store_taxonomy' && node.label === 'موتور سیکلت' &&
+    node.axis === 'store_taxonomy' && node.source_label === 'موتور سیکلت' &&
     node.taxonomy_origin === 'community_legacy_snapshot'
   );
   assert.ok(motorcycle);
@@ -63,6 +63,21 @@ test('historical community categories are explicitly marked and documented as un
   const legacy = graph.nodes.find(node => node.taxonomy_origin === 'community_legacy_snapshot');
   assert.ok(legacy);
   assert.equal(legacy.evidence_status, 'legacy_reference_unverified');
+});
+
+test('category naming standard and breadcrumb teach the same path structure across the interface', () => {
+  assert.match(html, /استاندارد فارسی راه‌یاب نسخه ۰٫۱/);
+  assert.match(js, /hit\.category_path_label/);
+  assert.match(js, /kg-breadcrumb-trail/);
+  assert.match(js, /مسیر دسته‌بندی/);
+  assert.match(js, /node\.source_label/);
+  assert.match(css, /\.kg-category-breadcrumb/);
+  const motorcycle = graph.nodes.find(node =>
+    node.node_type === 'store_category' && node.source_label === 'موتور سیکلت'
+  );
+  assert.ok(motorcycle);
+  assert.ok(motorcycle.category_path_label);
+  assert.match(motorcycle.category_path_label, /خودرو و موتورسیکلت/);
 });
 
 test('the explorer retains semantic concept traversal alongside the category tree', () => {
