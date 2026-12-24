@@ -775,6 +775,10 @@ const server = http.createServer(async (request, response) => {
     sendJson(response, 200, knowledge.getGraph());
     return;
   }
+  if (url.pathname === '/api/knowledge/naming-standard') {
+    sendJson(response, 200, knowledge.getNamingStandard());
+    return;
+  }
   if (url.pathname === '/api/knowledge/search') {
     const query = (url.searchParams.get('q') || '').trim();
     if (!query) {
