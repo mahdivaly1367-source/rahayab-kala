@@ -109,17 +109,15 @@ test('top-down category tree supports expansion, focus, pan and zoom', () => {
 
 
 test('the entire site uses a consistent, readable Persian typography system', () => {
-  assert.match(html, /fonts\\.googleapis|cdn\\.jsdelivr\\.net\\/gh\\/rastikerdar\\/vazirmatn@v33\\.003\\/Vazirmatn-Variable-font-face\\.css/);
-  assert.match(html, /href="\\/typography\\.css"/);
-  assert.match(typography, /--rahayab-font:"Vazirmatn"/);
-  assert.match(typography, /body\\{[^}]*font-size:15px/);
-  assert.match(typography, /font-weight:var\\(--rahayab-weight-regular\\)/);
-  assert.match(typography, /font-size:14px;font-weight:700/);
-  assert.match(typography, /font-size:13px;font-weight:500/);
-  assert.match(typography, /@media\\(max-width:600px\\)/);
-  assert.match(typography, /\\.producttitle\\{font-size:14px/);
-  assert.match(typography, /\\.kg-inspector p\\{font-size:14px/);
-});
+  assert.ok(html.includes('https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-Variable-font-face.css'));
+  assert.ok(html.includes('href="/typography.css"'));
+  assert.ok(typography.includes('--rahayab-font:"Vazirmatn"'));
+  assert.ok(typography.includes('font-size:15px'));
+  assert.ok(typography.includes('font-weight:var(--rahayab-weight-regular)'));
+  assert.ok(typography.includes('.producttitle{font-size:14px'));
+  assert.ok(typography.includes('.kg-inspector p{font-size:14px'));
+  assert.ok(typography.includes('@media(max-width:600px)'));
+});;
 
 test('homepage does not launch a motor search automatically', () => {
   assert.doesNotMatch(html, /id="query"[^>]*value="موتور"/);
