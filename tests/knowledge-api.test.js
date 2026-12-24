@@ -75,7 +75,7 @@ test('full graph endpoint returns versioned nodes and relations', async () => {
   const response = await fetch(baseUrl + '/api/knowledge/graph');
   const payload = await response.json();
   assert.equal(response.status, 200);
-  assert.equal(payload.graph_version, '1.1.0');
+  assert.equal(payload.graph_version, '2.0.0');
   assert.ok(payload.nodes.length > 100);
   assert.ok(payload.relations.length > 100);
 });
