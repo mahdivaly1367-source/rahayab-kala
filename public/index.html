@@ -98,12 +98,12 @@ body{background:#f5f5f5;color:#252a32}
 <section id="knowledgeExplorer" class="knowledge-explorer" aria-labelledby="kgTitle">
  <div class="kg-heading">
   <div>
-   <div class="kg-kicker">RAHAYAB KNOWLEDGE GRAPH</div>
-   <h2 id="kgTitle">از موضوعات کلی شروع کن؛ به کالای دقیق برس</h2>
-   <p>ابتدا یک حوزهٔ عمومی را انتخاب کن؛ بعد از دسته‌های فروشگاهی و مفاهیم مرتبط عبور کن تا به سامانه‌ها، کاربردها و محصولات برسی. شاخه‌ها از سمت راست به چپ باز می‌شوند.</p>
+   <div class="kg-kicker">RAHAYAB CATEGORY TREE</div>
+   <h2 id="kgTitle">درخت دسته‌بندی دیجی‌کالا؛ از بالا به پایین</h2>
+   <p>از ۱۸ دستهٔ سطح اول مشاهده‌شده شروع کن؛ هر دسته را باز کن تا زیرشاخه‌ها و مسیر رسیدن به گروه‌های دقیق‌تر را ببینی. ساختار نمودار عمودی و از ریشه به فرزند است.</p>
   </div>
   <div class="kg-stats">
-   <span class="kg-stat" id="kgVersion">در حال اتصال به گراف…</span>
+   <span class="kg-stat" id="kgVersion">در حال اتصال به درخت دسته‌بندی…</span>
    <span class="kg-stat" id="kgCounts">—</span>
   </div>
  </div>
@@ -112,13 +112,13 @@ body{background:#f5f5f5;color:#252a32}
   <div class="kg-level-intro">
    <span class="kg-level-mark">۱</span>
    <div class="kg-level-copy">
-    <strong>موضوعات اصلی راه‌یاب</strong>
-    <small>این سرعنوان‌ها گروه‌بندی موضوعی‌اند؛ دسته‌های ثبت‌شدهٔ فروشگاه در لایهٔ بعدی نمایش داده می‌شوند.</small>
+    <strong>دسته‌های سطح اول دیجی‌کالا</strong>
+    <small>این ۱۸ ریشه از منوی عمومی فروشگاه مشاهده شده‌اند؛ ریشهٔ بالای نمودار فقط برای نمایش درخت ساخته شده است.</small>
    </div>
   </div>
   <div class="kg-searchbar">
-   <input id="kgQuery" type="search" placeholder="جست‌وجو در موضوعات و مفاهیم؛ مثلاً فناوری، خانه، پمپ یا گلخانه..." aria-label="جست‌وجوی آزاد در گراف دانش">
-   <button type="button" class="primary" id="kgSearchButton">کشف مفهوم</button>
+   <input id="kgQuery" type="search" placeholder="جست‌وجو در نام دسته‌ها و مفاهیم؛ مثلاً موتور، پمپ، لپ‌تاپ یا تجهیزات گلخانه..." aria-label="جست‌وجو در دسته‌بندی‌ها و گراف دانش">
+   <button type="button" class="primary" id="kgSearchButton">کشف دسته یا مفهوم</button>
    <button type="button" class="kg-clear-search" id="kgClearSearch">پاک کردن</button>
   </div>
  </div>
@@ -128,45 +128,48 @@ body{background:#f5f5f5;color:#252a32}
  <div class="kg-graph-panel">
   <div class="kg-graph-head">
    <div class="kg-graph-title">
-    <strong>نقشهٔ موضوعی و شاخه‌های مرتبط</strong>
+    <strong>درخت سلسله‌مراتبی دسته‌بندی‌ها</strong>
     <small id="kgGraphSummary">در حال ساخت نمودار…</small>
    </div>
    <div class="kg-graph-head-actions">
-    <button type="button" id="kgShowAllRoots">بازگشت به موضوعات اصلی</button>
+    <button type="button" id="kgShowAllRoots">بازگشت به ریشه دسته‌بندی‌ها</button>
     <div class="kg-graph-tools" aria-label="کنترل نمودار">
     <button type="button" id="kgZoomOut" aria-label="کوچک‌نمایی">−</button>
-    <span id="kgZoomValue">100%</span>
+    <span id="kgZoomValue">75%</span>
     <button type="button" id="kgZoomIn" aria-label="بزرگ‌نمایی">+</button>
     <button type="button" id="kgZoomReset" aria-label="بازنشانی اندازه">↺</button>
     </div>
    </div>
   </div>
-  <div id="kgGraphViewport" class="kg-graph-viewport" aria-label="بوم نمودار تعاملی">
-   <svg id="kgGraph" role="img" aria-label="درخت افقی مفاهیم و کالاها" viewBox="0 0 1000 480">
-    <text x="500" y="240" text-anchor="middle" direction="rtl">در حال بارگذاری گراف دانش…</text>
+  <div id="kgGraphViewport" class="kg-graph-viewport" aria-label="بوم درخت دسته‌بندی از بالا به پایین">
+   <svg id="kgGraph" role="img" aria-label="درخت عمودی دسته‌بندی‌های دیجی‌کالا" viewBox="0 0 1000 480">
+    <text x="500" y="240" text-anchor="middle" direction="rtl">در حال بارگذاری درخت دسته‌بندی…</text>
    </svg>
   </div>
   <div class="kg-graph-footer">
-   <span>گره‌ها را انتخاب کن؛ علامت مثبت شاخه‌های بعدی را باز می‌کند.</span>
-   <span>زمینه را بکش یا با نوار پیمایش حرکت کن. سمت راست، ریشهٔ شاخه است.</span>
+   <span>روی هر دسته بزن تا زیرشاخه‌هایش باز یا بسته شوند.</span>
+   <span>درخت از بالا به پایین است؛ برای شاخه‌های عریض، بوم را افقی جابه‌جا کن.</span>
   </div>
  </div>
 
  <section class="kg-inspector" aria-live="polite">
   <div class="kg-inspector-main">
-   <span class="kg-inspector-type" id="kgInspectorType">نقشه تعاملی دانش</span>
-   <h3 id="kgInspectorTitle">یک گره را انتخاب کن</h3>
-   <p id="kgInspectorDescription">از یکی از موضوعات اصلی شروع کن و شاخه‌های مرتبط را باز کن. با انتخاب هر گره می‌توانی مسیر آن را به مرکز نمودار تبدیل کنی.</p>
+   <span class="kg-inspector-type" id="kgInspectorType">درخت دسته‌بندی تعاملی</span>
+   <h3 id="kgInspectorTitle">یک دسته را انتخاب کن</h3>
+   <p id="kgInspectorDescription">از ریشهٔ دسته‌بندی‌ها شروع کن. زیرشاخه‌های مرجع تاریخی با برچسب مجزا نمایش داده می‌شوند و تا بررسی زنده، دسته رسمی فعلی محسوب نمی‌شوند.</p>
    <div id="kgInspectorBadges" class="kg-inspector-badges"></div>
    <div id="kgImageGallery" class="kg-image-gallery" hidden></div>
    <div id="kgInspectorRelations" class="kg-inspector-relations"></div>
    <div id="kgInspectorProductLink" class="kg-inspector-product-link"></div>
   </div>
   <div class="kg-inspector-actions">
-   <button type="button" id="kgFocusButton" hidden>مرکز نمودار روی این مفهوم</button>
+   <button type="button" id="kgFocusButton" hidden>نمایش مستقل این شاخه</button>
    <button type="button" id="kgLiveQueryButton" hidden>جست‌وجوی زنده در فروشگاه</button>
-     </div>
+  </div>
  </section>
+
+ <p class="kg-explorer-note">ریشه‌های سطح اول از منوی عمومی فعلی دیجی‌کالا ثبت شده‌اند. بخشی از زیرشاخه‌های عمیق‌تر از یک snapshot جامعه‌محور تاریخی با مجوز GPL-3.0 وارد شده‌اند؛ این شاخه‌ها عمداً با برچسب «مرجع تاریخی؛ تأیید جاری نشده» مشخص‌اند و نباید با taxonomy رسمی و به‌روز فروشگاه اشتباه گرفته شوند. منبع و روش نگاشت در سند پژوهش ثبت شده است.</p>
+</section>
 
  <p class="kg-explorer-note">۱۳ سرعنوان موضوعی، گروه‌بندی پیشنهادی راه‌یاب بر پایهٔ ۱۸ عنوان سطح اول مشاهده‌شده در منوی عمومی فروشگاه‌اند و دسته‌بندی رسمی دیجی‌کالا نیستند. عمق هر شاخه به شواهد و روابط ثبت‌شده محدود است. قیمت، فروشنده و موجودی محصولات پژوهشی تأیید نشده‌اند.</p>
 </section>
