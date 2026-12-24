@@ -1,0 +1,156 @@
+/* Rahayab Kala typography system v1
+   Primary Persian typeface: Vazirmatn Variable (OFL-1.1).
+   A single type family and measured scale are shared by every page component. */
+:root{
+  --rahayab-font:"Vazirmatn","Segoe UI",Tahoma,Arial,sans-serif;
+  --rahayab-text:#303640;
+  --rahayab-muted:#68717d;
+  --rahayab-weight-regular:400;
+  --rahayab-weight-medium:500;
+  --rahayab-weight-semibold:600;
+  --rahayab-weight-bold:700;
+}
+html,body{
+  font-family:var(--rahayab-font);
+  font-synthesis:none;
+  text-rendering:optimizeLegibility;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+body{
+  color:var(--rahayab-text);
+  font-size:15px;
+  font-weight:var(--rahayab-weight-regular);
+  line-height:1.9;
+  letter-spacing:0;
+}
+button,input,textarea,select{
+  font-family:var(--rahayab-font);
+  font-synthesis:none;
+  letter-spacing:0;
+}
+button{font-weight:var(--rahayab-weight-semibold)}
+input,textarea,select{font-weight:var(--rahayab-weight-regular)}
+input::placeholder,textarea::placeholder{font-family:var(--rahayab-font);font-weight:400;color:#9299a3}
+
+/* Brand and primary search */
+.brand{font-size:20px;font-weight:800;line-height:1.65}
+.subtitle{font-size:13px;font-weight:400;line-height:1.7}
+.pill{font-size:12px;font-weight:600;line-height:1.7}
+.hero .eyebrow{font-size:13px;font-weight:700;line-height:1.8}
+.hero h1{font-size:clamp(29px,3.8vw,42px);font-weight:800;line-height:1.55;letter-spacing:0}
+.hero p{font-size:15px;font-weight:400;line-height:2}
+.searchrow input{font-size:16px;font-weight:400;line-height:1.7}
+.primary,.secondary,.quiet{font-size:13px;font-weight:700;line-height:1.7}
+.search-options{font-size:13px;font-weight:500;line-height:1.8}
+.chip{font-size:13px;font-weight:600;line-height:1.7}
+.warning{font-size:14px;font-weight:500;line-height:1.95}
+.warning b{font-weight:700}
+.toolbar h2{font-size:21px;font-weight:750;line-height:1.6}
+.toolbar p{font-size:14px;font-weight:400;line-height:1.8}
+.counts{font-size:13px;font-weight:500}
+.status{font-size:14px;font-weight:500;line-height:1.9}
+.status b,.status strong{font-weight:700}
+
+/* Product cards and results */
+.producttitle{font-size:14px;font-weight:700;line-height:1.9}
+.meta{font-size:12px;font-weight:400;line-height:1.8}
+.tag{font-size:12px;font-weight:500;line-height:1.65}
+.price{font-size:15px;font-weight:750;line-height:1.8}
+.noprice{font-size:13px;font-weight:500;line-height:1.8}
+.productfoot a{font-size:13px;font-weight:700;line-height:1.8}
+.sourcequery{font-size:12px;font-weight:500;line-height:1.8}
+.placeholder{font-size:13px;font-weight:500;line-height:1.8}
+.discovery-title{font-size:15px;font-weight:700;line-height:1.8}
+.discovery-help{font-size:13px;font-weight:400;line-height:1.8}
+.discovery-chip{font-size:13px;font-weight:600;line-height:1.8}
+.discovery-chip small{font-size:12px;font-weight:400;line-height:1.7}
+.grouphead h3{font-size:15px;font-weight:700;line-height:1.8}
+.grouphead span{font-size:12px;font-weight:500}
+.empty{font-size:14px;font-weight:500;line-height:1.9}
+.empty b{font-size:16px;font-weight:700;line-height:1.8}
+.footnote{font-size:13px;font-weight:400;line-height:2}
+.affiliate-search-note{font-size:12px;font-weight:500;line-height:1.9}
+.affiliate-notice-mark{font-weight:800}
+.affiliate-notice-copy strong{font-size:14px;font-weight:700;line-height:1.8}
+.affiliate-notice-copy p{font-size:13px;font-weight:400;line-height:1.9}
+.affiliate-notice>a{font-size:12px;font-weight:700;line-height:1.75}
+.concept-heading{font-size:14px;font-weight:700;line-height:1.8}
+.concept-help{font-size:13px;font-weight:400;line-height:1.8}
+.concept-chip{font-size:13px;font-weight:600;line-height:1.8}
+.concept-chip small{font-size:12px;font-weight:400;line-height:1.7}
+
+/* Category explorer */
+.kg-kicker{font-size:11px;font-weight:700;letter-spacing:.35px}
+.kg-heading h2{font-size:clamp(23px,2.4vw,31px);font-weight:800;line-height:1.55}
+.kg-heading p{font-size:14px;font-weight:400;line-height:2}
+.kg-stat{font-size:12px;font-weight:600;line-height:1.7}
+.kg-level-mark{font-weight:800}
+.kg-level-copy strong{font-size:14px;font-weight:700;line-height:1.8}
+.kg-level-copy small{font-size:12px;font-weight:400;line-height:1.8}
+.kg-searchbar input{font-size:15px;font-weight:400}
+.kg-searchbar .primary,.kg-clear-search{font-size:13px;font-weight:700}
+.kg-search-heading{font-size:14px;font-weight:700;line-height:1.8}
+.kg-search-hit strong{font-size:13px;font-weight:700;line-height:1.8}
+.kg-search-hit small{font-size:12px;font-weight:400;line-height:1.7}
+.kg-no-hits{font-size:13px;font-weight:500;line-height:1.9}
+.kg-graph-title strong{font-size:15px;font-weight:700;line-height:1.8}
+.kg-graph-title small{font-size:12px;font-weight:400;line-height:1.8}
+#kgShowAllRoots{font-size:12px;font-weight:700}
+.kg-graph-tools button{font-family:var(--rahayab-font);font-weight:700}
+#kgZoomValue{font-size:12px;font-weight:600}
+.kg-graph-footer{font-size:12px;font-weight:500;line-height:1.85}
+.kg-svg-label{font-family:var(--rahayab-font);font-size:15px;font-weight:750}
+.kg-svg-subtitle{font-family:var(--rahayab-font);font-size:12px;font-weight:500}
+.kg-inspector-type{font-size:12px;font-weight:700}
+.kg-inspector h3{font-size:19px;font-weight:750;line-height:1.7}
+.kg-inspector p{font-size:14px;font-weight:400;line-height:2}
+.kg-inspector-badge{font-size:12px;font-weight:500;line-height:1.8}
+.kg-inspector-actions button,.kg-evidence-link{font-size:13px;font-weight:700;line-height:1.8}
+.kg-inspector-relations>strong{font-size:13px;font-weight:700;line-height:1.8}
+.kg-inspector-link span{font-size:12px;font-weight:700;line-height:1.8}
+.kg-inspector-link small{font-size:11px;font-weight:400;line-height:1.7}
+.kg-candidate-note{font-size:12px;font-weight:500;line-height:1.9}
+.kg-gallery-heading strong{font-size:14px;font-weight:700}
+.kg-gallery-heading small{font-size:12px;font-weight:400}
+.kg-gallery-loading,.kg-gallery-empty{font-size:13px;font-weight:500;line-height:1.9}
+.kg-photo-title{font-size:12px;font-weight:500;line-height:1.85}
+.kg-photo-source{font-size:11px;font-weight:700}
+.kg-photo-fallback{font-size:12px;font-weight:500}
+.kg-gallery-note,.kg-explorer-note{font-size:12px;font-weight:400;line-height:1.95}
+.kg-category-breadcrumb>strong{font-size:12px;font-weight:700}
+.kg-breadcrumb-item{font-family:var(--rahayab-font);font-size:12px;font-weight:600;line-height:1.8}
+.kg-breadcrumb-separator{font-family:var(--rahayab-font);font-weight:700}
+
+@media(max-width:600px){
+  body{font-size:14.5px;line-height:1.9}
+  .brand{font-size:18px}
+  .pill{font-size:11.5px}
+  .hero h1{font-size:clamp(27px,7vw,32px)}
+  .hero p{font-size:14px}
+  .searchrow input{font-size:15px}
+  .primary,.secondary,.quiet,.chip{font-size:12.5px}
+  .search-options{font-size:12px}
+  .toolbar h2{font-size:19px}
+  .toolbar p{font-size:13px}
+  .producttitle{font-size:13px}
+  .meta,.tag{font-size:11.5px}
+  .price{font-size:14px}
+  .noprice,.productfoot a{font-size:12px}
+  .affiliate-notice-copy strong{font-size:13px}
+  .affiliate-notice-copy p{font-size:12px}
+  .concept-chip{font-size:12.5px}
+  .kg-heading h2{font-size:22px}
+  .kg-heading p{font-size:13px}
+  .kg-level-copy strong{font-size:13px}
+  .kg-level-copy small{font-size:11.5px}
+  .kg-searchbar input{font-size:14px}
+  .kg-graph-title strong{font-size:14px}
+  .kg-graph-footer{font-size:11.5px}
+  .kg-inspector h3{font-size:18px}
+  .kg-inspector p{font-size:13px}
+  .kg-inspector-badge{font-size:11.5px}
+  .kg-photo-title{font-size:11.5px}
+  .kg-gallery-note,.kg-explorer-note{font-size:11.5px}
+  .kg-breadcrumb-item{font-size:11.5px}
+}
