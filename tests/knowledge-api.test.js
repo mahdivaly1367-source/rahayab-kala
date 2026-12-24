@@ -48,6 +48,16 @@ test('knowledge summary endpoint returns graph counts and axes', async () => {
   assert.ok(payload.axes.system > 0);
 });
 
+test('Persian category naming standard is available from the API', async () => {
+  const response = await fetch(baseUrl + '/api/knowledge/naming-standard');
+  const payload = await response.json();
+  assert.equal(response.status, 200);
+  assert.equal(payload.standard_id, 'rahayab-fa-category-naming');
+  assert.equal(payload.version, '0.1.0');
+  assert.ok(payload.core_model.hierarchy_levels.length >= 5);
+  assert.ok(payload.rules.length >= 10);
+});
+
 test('knowledge search endpoint returns separated greenhouse products', async () => {
   const response = await fetch(baseUrl + '/api/knowledge/search?q=' + encodeURIComponent('گلخانه'));
   const payload = await response.json();
