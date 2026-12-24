@@ -175,3 +175,52 @@
 .kg-breadcrumb-item:disabled{opacity:1}
 .kg-breadcrumb-separator{color:#c15a6a;font-size:14px;font-weight:900}
 @media(max-width:600px){.kg-category-breadcrumb{padding:9px}.kg-breadcrumb-item{font-size:9px;padding:4px 7px}}
+
+/* Readable Persian category cards: fixed inner text area, RTL-safe anchoring and stronger type scale. */
+#kgGraph{max-width:none!important}
+#kgGraph .kg-svg-label,
+#kgGraph .kg-svg-subtitle{
+  direction:rtl;
+  unicode-bidi:plaintext;
+  text-anchor:start;
+  text-rendering:geometricPrecision;
+}
+#kgGraph .kg-svg-label{
+  font-family:Vazirmatn,"IRANSansX","IRANSans","Noto Sans Arabic",Tahoma,"Segoe UI",Arial,sans-serif;
+  font-size:15px;
+  font-weight:800;
+  fill:#263746;
+  letter-spacing:0;
+}
+#kgGraph .kg-svg-subtitle{
+  font-family:Vazirmatn,"IRANSansX","IRANSans","Noto Sans Arabic",Tahoma,"Segoe UI",Arial,sans-serif;
+  font-size:11.5px;
+  font-weight:600;
+  fill:#71808d;
+  letter-spacing:0;
+}
+#kgGraph .kg-node-icon{
+  font-family:"Segoe UI",Tahoma,Arial,sans-serif;
+  font-size:28px;
+}
+#kgGraph .kg-svg-card{
+  stroke-width:1.8;
+  filter:drop-shadow(0 5px 10px rgba(37,53,69,.09));
+}
+#kgGraph .kg-svg-node.root .kg-svg-card{stroke-width:2.2}
+#kgGraph .kg-svg-node.selected .kg-svg-card{stroke-width:2.8}
+#kgGraph .kg-svg-expand{stroke-width:2.5}
+.kg-graph-viewport{
+  height:min(74vh,740px);
+  min-height:520px;
+  background-color:#fcfcfd;
+  background-image:radial-gradient(circle at 1px 1px,rgba(99,112,130,.12) 1px,transparent 1.4px);
+  background-size:26px 26px;
+}
+.kg-graph-panel{border-color:#e1e5eb}
+.kg-graph-head{background:linear-gradient(90deg,#fafbfc,#fff)}
+@media(max-width:600px){
+  .kg-graph-viewport{height:min(70vh,620px);min-height:440px}
+  #kgGraph .kg-svg-label{font-size:15px}
+  #kgGraph .kg-svg-subtitle{font-size:11.5px}
+}
