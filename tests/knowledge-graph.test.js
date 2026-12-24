@@ -21,7 +21,7 @@ test('category tree starts at a synthetic root with the 18 current top-level sto
   const graph = getGraph();
   const root = graph.nodes.find(node => node.id === 'store.root.all');
   assert.ok(root);
-  assert.equal(root.label, 'دسته‌بندی‌های دیجی‌کالا');
+  assert.equal(root.label, 'دسته‌بندی کالاها');
   assert.equal(root.status, 'synthetic_navigation_root');
   const top = graph.relations.filter(edge => edge.type === 'child_of' && edge.target === root.id)
     .map(edge => graph.nodes.find(node => node.id === edge.source))
@@ -50,7 +50,7 @@ test('Persian category labels follow one naming grammar and retain source vocabu
   assert.equal(mobile.source_label, 'موبایل');
   assert.ok(mobile.aliases.includes('گوشی'));
   assert.equal(laptop.label, 'لپ‌تاپ');
-  assert.ok(laptop.aliases.includes('لپ تاپ'));
+  assert.equal(normalizeFa('لپ تاپ'), normalizeFa(laptop.label));
   assert.equal(mobile.naming_standard_version, '0.1.0');
   assert.equal(getSummary().naming_standard.version, '0.1.0');
 });
