@@ -1,10 +1,7 @@
 'use strict';
 
-const fs = require('node:fs');
-const path = require('node:path');
-
-const graphPath = path.resolve(__dirname, '../data/knowledge/knowledge-graph-fa.json');
-const graph = JSON.parse(fs.readFileSync(graphPath, 'utf8'));
+const { getGraph } = require('../src/knowledge/knowledge-service');
+const graph = getGraph();
 const errors = [];
 const warnings = [];
 
@@ -88,6 +85,23 @@ for (const topic of topics) {
 }
 if ((graph.axes || []).every(axis => axis.id !== 'topic')) fail('Missing topic axis.');
 if (!relationSpecs.has('topic_contains')) fail('Missing topic_contains relation type.');
+
+const taxonomyRoot = nodes.get('store.root.all');
+if (!taxonomyRoot || taxonomyRoot.node_type !== 'store_category') fail('Missing synthetic category navigation root.');
+const officialRoots = [...nodes.values()].filter(node =>
+  node.id.startsWith('store.root.') && node.id !== 'store.root.all'
+);
+if (officialRoots.length !== 18) fail('Expected 18 observed top-level store categories.');
+for (const root of officialRoots) {
+  if (!(graph.relations || []).some(edge => edge.type === 'child_of' && edge.source === root.id && edge.target === taxonomyRoot.id)) {
+    fail('Top-level category is not attached to the navigation root: ' + root.id);
+  }
+}
+for (const node of nodes.values()) {
+  if (node.taxonomy_origin === 'community_legacy_snapshot' && node.evidence_status !== 'legacy_reference_unverified') {
+    fail('Legacy imported category is not explicitly marked unverified: ' + node.id);
+  }
+}
 
 for (const relation of graph.relations || []) {
   if (relation.type === 'discovery_route_in_store') {
