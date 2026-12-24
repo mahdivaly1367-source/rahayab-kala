@@ -23,7 +23,7 @@ test('health endpoint reports the knowledge graph version', async () => {
   const response = await fetch(baseUrl + '/api/health');
   const payload = await response.json();
   assert.equal(response.status, 200);
-  assert.equal(payload.knowledgeGraphVersion, '1.1.0');
+  assert.equal(payload.knowledgeGraphVersion, '2.0.0');
 });
 
 test('affiliate configuration stays disabled until publisher and media are approved', async () => {
