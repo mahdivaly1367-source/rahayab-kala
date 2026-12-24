@@ -1,6 +1,7 @@
 'use strict';
 
-const graph = require('../../data/knowledge/knowledge-graph-fa.json');
+const baseGraph = require('../../data/knowledge/knowledge-graph-fa.json');
+const categoryReference = require('../../data/research/digikala-category-reference-legacy-fa.json');
 
 function normalizeFa(value) {
   return String(value || '')
@@ -14,6 +15,129 @@ function normalizeFa(value) {
     .trim();
 }
 
+function buildCategoryGraph() {
+  const graph = {
+    ...baseGraph,
+    graph_version: '2.0.0',
+    generated_at: '2026-12-24',
+    status: 'category_hierarchy_reference_baseline',
+    description: 'درخت دسته‌بندی با ریشه‌های مشاهده‌شده در منوی فعلی دیجی‌کالا و زیرشاخه‌های دانشی/تاریخی که سطح اعتبار هرکدام جداگانه مشخص شده است.',
+    source_datasets: [...(baseGraph.source_datasets || []), 'data/research/digikala-category-reference-legacy-fa.json'],
+    nodes: [...baseGraph.nodes],
+    relations: [...baseGraph.relations],
+    category_tree_policy: '۱۸ ریشه از منوی عمومی فعلی دیجی‌کالا مشاهده شده‌اند. زیرشاخه‌های واردشده از مرجع جامعه‌محور قدیمی با وضعیت legacy_reference_unverified مشخص‌اند و تا تأیید زنده، دسته جاری فروشگاه محسوب نمی‌شوند.'
+  };
+
+  const nodeById = new Map(graph.nodes.map(node => [node.id, node]));
+  const relationParents = new Set(
+    graph.relations
+      .filter(edge => ['child_of', 'listed_under'].includes(edge.type))
+      .map(edge => edge.source + '|' + edge.target)
+  );
+
+  const syntheticRoot = {
+    id: 'store.root.all',
+    node_type: 'store_category',
+    axis: 'store_taxonomy',
+    label: 'دسته‌بندی‌های دیجی‌کالا',
+    description: 'ریشه نمایشی راه‌یاب برای مرور درخت از بالا به پایین؛ این عنوان یک دسته رسمی فروشگاه نیست.',
+    aliases: [],
+    status: 'synthetic_navigation_root',
+    evidence_status: 'synthetic_navigation_root',
+    display_order: 0
+  };
+  graph.nodes.push(syntheticRoot);
+  nodeById.set(syntheticRoot.id, syntheticRoot);
+
+  const officialRoots = graph.nodes
+    .filter(node => /^store\.root\.\d{2}$/.test(node.id))
+    .sort((a, b) => a.id.localeCompare(b.id));
+  officialRoots.forEach((node, index) => {
+    node.display_order = index + 1;
+    const signature = node.id + '|' + syntheticRoot.id;
+    if (!relationParents.has(signature)) {
+      graph.relations.push({
+        id: 'rel.store.root.all.' + String(index + 1).padStart(2, '0'),
+        type: 'child_of',
+        source: node.id,
+        target: syntheticRoot.id,
+        confidence: 'high',
+        note: 'پیوند ناوبری ریشه‌ای؛ عنوان بالادست صرفاً برای نمایش ساخته شده است.'
+      });
+      relationParents.add(signature);
+    }
+  });
+
+  const sourceToGraphId = new Map();
+  let importedCount = 0;
+  for (const item of categoryReference.categories) {
+    const parentId = item.parent_key
+      ? sourceToGraphId.get(item.parent_key)
+      : item.mapped_root_id;
+    if (!parentId || !nodeById.has(parentId)) continue;
+
+    const parent = nodeById.get(parentId);
+    let targetId = null;
+    if (parentId === item.mapped_root_id && normalizeFa(parent.label) === normalizeFa(item.name)) {
+      targetId = parentId;
+    } else {
+      const match = graph.nodes.find(node =>
+        node.node_type === 'store_category' &&
+        normalizeFa(node.label) === normalizeFa(item.name) &&
+        relationParents.has(node.id + '|' + parentId)
+      );
+      if (match) targetId = match.id;
+    }
+
+    if (!targetId) {
+      targetId = 'store.community.' + item.key;
+      const node = {
+        id: targetId,
+        node_type: 'store_category',
+        axis: 'store_taxonomy',
+        label: item.name,
+        description: 'این شاخه از یک مرجع جامعه‌محور تاریخی استخراج شده و با منوی فعلی دیجی‌کالا تطبیق زنده نشده است.',
+        aliases: [],
+        status: 'legacy_reference_unverified',
+        evidence_status: 'legacy_reference_unverified',
+        taxonomy_origin: 'community_legacy_snapshot',
+        taxonomy_source: 'BaseMax/DigikalaShopCategories',
+        source_category_key: item.key,
+        source_root_name: item.legacy_root_name,
+        source_path: item.source_path,
+        mapped_root_id: item.mapped_root_id,
+        inherited_from_unlabelled_parent: Boolean(item.inherited_from_unlabelled_parent),
+        mapping_note: item.mapping_note || null,
+        observed_at: null
+      };
+      graph.nodes.push(node);
+      nodeById.set(targetId, node);
+      const signature = targetId + '|' + parentId;
+      if (!relationParents.has(signature)) {
+        graph.relations.push({
+          id: 'rel.' + targetId.replace(/[^a-zA-Z0-9._-]/g, '.'),
+          type: 'child_of',
+          source: targetId,
+          target: parentId,
+          confidence: 'unverified',
+          note: 'رابطه والد/فرزند از snapshot جامعه‌محور قدیمی؛ نیازمند تأیید با منوی زنده.'
+        });
+        relationParents.add(signature);
+      }
+      importedCount++;
+    }
+    sourceToGraphId.set(item.key, targetId);
+  }
+
+  graph.category_tree_counts = {
+    official_root_categories: officialRoots.length,
+    source_reference_categories: categoryReference.categories.length,
+    imported_legacy_nodes: importedCount
+  };
+  return graph;
+}
+
+const graph = buildCategoryGraph();
 const nodeById = new Map(graph.nodes.map(node => [node.id, node]));
 const relationByNode = new Map();
 
@@ -53,11 +177,16 @@ function getSummary() {
       product_candidates: graph.nodes.filter(node => node.node_type === 'product_candidate').length,
       unresolved_concepts: graph.nodes.filter(node => node.node_type === 'concept' && node.status === 'needs_store_evidence').length,
       topics: graph.nodes.filter(node => node.node_type === 'topic').length,
+      categories: graph.nodes.filter(node => node.node_type === 'store_category' && node.id !== 'store.root.all').length,
+      official_root_categories: graph.category_tree_counts.official_root_categories,
+      source_reference_categories: graph.category_tree_counts.source_reference_categories,
+      imported_legacy_nodes: graph.category_tree_counts.imported_legacy_nodes
     },
     node_types: nodeTypes,
     axes,
     relation_types: relationTypes,
     availability_policy: graph.availability_policy,
+    category_tree_policy: graph.category_tree_policy
   };
 }
 
