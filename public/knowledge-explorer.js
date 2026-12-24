@@ -35,7 +35,9 @@ async function initKnowledgeExplorer() {
     affiliate_link_resolves_to_dkp: 'شناسه مقصد پیوند افیلیت ثبت شده',
     third_party_listing_digikala_route_unresolved: 'مسیر فروشگاهی حل‌نشده',
     third_party_market_only: 'شاهد بازار شخص ثالث',
-    unverified_candidate: 'نامزد تأییدنشده'
+    unverified_candidate: 'نامزد تأییدنشده',
+    legacy_reference_unverified: 'مرجع تاریخی جامعه‌محور؛ تأیید جاری نشده',
+    synthetic_navigation_root: 'ریشه نمایشی راه‌یاب'
   };
   const relationLabels = {
     is_a: 'گونه‌ای از',
@@ -55,10 +57,10 @@ async function initKnowledgeExplorer() {
   let nodeMap = new Map();
   let focusedNodeId = null;
   let selectedNodeId = null;
-  let expanded = new Set();
+  let expanded = new Set(['store.root.all']);
   let searchTimer = null;
   let searchRequest = 0;
-  let zoom = 1;
+  let zoom = 0.75;
   let lastLayout = null;
   const photoSearchCache = new Map();
   const imageByNodeId = new Map();
@@ -100,6 +102,7 @@ async function initKnowledgeExplorer() {
   }
 
   function nodeIcon(node) {
+    if (node.id === 'store.root.all') return '▦';
     if (node.node_type === 'topic') return node.icon || '◆';
     if (isProduct(node)) return '▣';
     if (node.axis === 'store_taxonomy') return '▤';
@@ -301,7 +304,6 @@ async function initKnowledgeExplorer() {
         if (edge.type === 'used_in' && edge.target === node.id) add(edge, edge.source);
       } else if (node.axis === 'store_taxonomy') {
         if (['child_of', 'listed_under'].includes(edge.type) && edge.target === node.id) add(edge, edge.source);
-        if (edge.type === 'discovery_route_in_store' && edge.target === node.id) add(edge, edge.source);
       } else if (node.axis === 'application') {
         if (edge.type === 'serves_application' && edge.target === node.id) add(edge, edge.source);
       } else if (node.axis === 'technical_feature') {
@@ -310,6 +312,9 @@ async function initKnowledgeExplorer() {
     }
 
     return [...found.values()].sort((a, b) => {
+      if (node.id === 'store.root.all') {
+        return (a.node.display_order || 999) - (b.node.display_order || 999);
+      }
       const priority = item => isProduct(item.node) ? 4
         : item.node.node_type === 'store_category' ? 1
         : item.node.node_type === 'system' ? 2
@@ -321,67 +326,53 @@ async function initKnowledgeExplorer() {
 
   function rootNodes() {
     if (focusedNodeId && nodeMap.has(focusedNodeId)) return [nodeMap.get(focusedNodeId)];
-    return graph.nodes
-      .filter(node => node.node_type === 'topic')
-      .sort((a, b) => (a.display_order || 999) - (b.display_order || 999));
+    const root = nodeMap.get('store.root.all');
+    return root ? [root] : [];
   }
 
   function buildVisibleTree() {
     const roots = rootNodes();
-    const seenPerPath = new Set();
     const entries = [];
     let maxDepth = 0;
-    let leafCount = 0;
 
     function visit(node, depth, pathSet) {
       maxDepth = Math.max(maxDepth, depth);
       const entry = { node, depth, children: [], x: 0, y: 0, relation: null };
-      if (depth >= 5 || !expanded.has(node.id)) {
-        leafCount++;
-        return entry;
-      }
+      if (depth >= 8 || !expanded.has(node.id)) return entry;
 
       const nextPath = new Set(pathSet);
       nextPath.add(node.id);
-      const children = relationChildren(node);
-      for (const child of children) {
+      for (const child of relationChildren(node)) {
         if (nextPath.has(child.node.id)) continue;
-        const childEntry = visit(child.node, depth + 1, nextPath, false);
+        const childEntry = visit(child.node, depth + 1, nextPath);
         childEntry.relation = child.relation;
         entry.children.push(childEntry);
       }
-      if (!entry.children.length) leafCount++;
       return entry;
     }
 
-    roots.forEach(root => {
-      const rootEntry = visit(root, 0, seenPerPath, Boolean(focusedNodeId));
-      entries.push(rootEntry);
-    });
-
-    const nodeWidth = 308;
+    roots.forEach(root => entries.push(visit(root, 0, new Set())));
+    const nodeWidth = 260;
     const nodeHeight = 112;
-    const columnGap = 366;
-    const width = Math.max(1160, 414 + maxDepth * columnGap);
-    let cursorY = 54;
+    const horizontalGap = 44;
+    const verticalGap = 168;
+    const topPadding = 44;
+    let cursorX = 36;
 
     function position(entry) {
-      entry.x = width - nodeWidth - 38 - entry.depth * columnGap;
       if (entry.children.length) {
         entry.children.forEach(position);
-        entry.y = (entry.children[0].y + entry.children[entry.children.length - 1].y) / 2;
+        entry.x = (entry.children[0].x + entry.children[entry.children.length - 1].x) / 2;
       } else {
-        entry.y = cursorY;
-        cursorY += 130;
+        entry.x = cursorX;
+        cursorX += nodeWidth + horizontalGap;
       }
+      entry.y = topPadding + entry.depth * verticalGap;
     }
 
-    entries.forEach((entry, index) => {
-      position(entry);
-      cursorY += index < entries.length - 1 ? 20 : 0;
-    });
-
-    const height = Math.max(500, cursorY + 56);
+    entries.forEach(position);
+    const width = Math.max(1160, cursorX - horizontalGap + 36);
+    const height = Math.max(420, topPadding + maxDepth * verticalGap + nodeHeight + 52);
     return { roots: entries, width, height, nodeWidth, nodeHeight, maxDepth };
   }
 
@@ -419,9 +410,11 @@ async function initKnowledgeExplorer() {
     const node = entry.node;
     const group = svg('g', {
       class: 'kg-svg-node' + (node.node_type === 'topic' ? ' topic' : '') +
+        (node.evidence_status === 'legacy_reference_unverified' ? ' legacy' : '') +
+        (node.status === 'synthetic_navigation_root' ? ' synthetic' : '') +
         (selectedNodeId === node.id ? ' selected' : '') +
         (entry.depth === 0 ? ' root' : ''),
-      transform: 'translate(' + entry.x + ',' + (entry.y - layout.nodeHeight / 2) + ')',
+      transform: 'translate(' + entry.x + ',' + entry.y + ')',
       tabindex: '0',
       role: 'button',
       'aria-label': node.label + (relationChildren(node).length ? '، دارای شاخه‌های بیشتر' : ''),
@@ -533,30 +526,28 @@ async function initKnowledgeExplorer() {
     canvas.style.height = (layout.height * zoom) + 'px';
 
     const defs = svg('defs');
-    const gradient = svg('linearGradient', { id: 'kgLineGradient', x1: '0', x2: '1', y1: '0', y2: '0' });
-    gradient.append(svg('stop', { offset: '0%', 'stop-color': '#b8d9c0' }));
-    gradient.append(svg('stop', { offset: '100%', 'stop-color': '#83b79b' }));
+    const gradient = svg('linearGradient', { id: 'kgLineGradient', x1: '0', x2: '0', y1: '0', y2: '1' });
+    gradient.append(svg('stop', { offset: '0%', 'stop-color': '#f0a2ad' }));
+    gradient.append(svg('stop', { offset: '100%', 'stop-color': '#e7bac0' }));
     defs.appendChild(gradient);
     canvas.appendChild(defs);
 
     const all = [];
     layout.roots.forEach(root => collectEntries(root, all));
-    const entriesById = new Map(all.map(entry => [entry.node.id + ':' + entry.depth, entry]));
 
     function drawLinks(entry) {
       entry.children.forEach(child => {
-        const startX = entry.x;
-        const startY = entry.y;
-        const endX = child.x + layout.nodeWidth;
+        const startX = entry.x + layout.nodeWidth / 2;
+        const startY = entry.y + layout.nodeHeight;
+        const endX = child.x + layout.nodeWidth / 2;
         const endY = child.y;
-        const bend = Math.max(48, (startX - endX) * .44);
-        const path = svg('path', {
+        const middleY = startY + Math.max(24, (endY - startY) / 2);
+        canvas.appendChild(svg('path', {
           class: 'kg-svg-link',
           d: 'M ' + startX + ' ' + startY +
-            ' C ' + (startX - bend) + ' ' + startY + ', ' +
-            (endX + bend) + ' ' + endY + ', ' + endX + ' ' + endY
-        });
-        canvas.appendChild(path);
+            ' C ' + startX + ' ' + middleY + ', ' +
+            endX + ' ' + middleY + ', ' + endX + ' ' + endY
+        }));
         drawLinks(child);
       });
     }
@@ -565,15 +556,18 @@ async function initKnowledgeExplorer() {
     all.forEach(entry => canvas.appendChild(createNodeGroup(entry, layout)));
 
     $('kgGraphSummary').textContent =
-      all.length + ' گره روی نمودار · ' + layout.maxDepth + ' سطح بازشده';
+      all.length + ' گره در نمای فعلی · ' + (layout.maxDepth + 1) + ' سطح عمودی';
     $('kgZoomValue').textContent = Math.round(zoom * 100) + '%';
 
     requestAnimationFrame(() => {
-      if (viewport && !focusedNodeId) viewport.scrollLeft = viewport.scrollWidth;
+      if (viewport && !viewport.dataset.centeredOnce) {
+        viewport.scrollLeft = Math.max(0, (viewport.scrollWidth - viewport.clientWidth) / 2);
+        viewport.dataset.centeredOnce = '1';
+      }
     });
   }
 
-  function describeSelection(node) {
+    function describeSelection(node) {
     selectedNodeId = node.id;
     $('kgInspectorType').textContent = typeLabels[node.node_type] || labels[node.axis] || 'گره دانش';
     $('kgInspectorTitle').textContent = node.label;
@@ -584,7 +578,10 @@ async function initKnowledgeExplorer() {
     badges.replaceChildren();
     const status = node.status || node.evidence_status;
     if (status) addBadge(badges, statusLabels[status] || status,
-      status === 'needs_store_evidence' ? 'caution' : 'positive');
+      ['needs_store_evidence','legacy_reference_unverified'].includes(status) ? 'caution' : 'positive');
+    if (node.taxonomy_origin) addBadge(badges, 'منبع: مرجع تاریخی جامعه‌محور', 'caution');
+    if (node.source_path && node.source_path.length) addBadge(badges, 'مسیر ثبت‌شده: ' + node.source_path.join(' ← '), 'caution');
+    if (node.mapping_note) addBadge(badges, node.mapping_note, 'caution');
     if (isProduct(node)) {
       addBadge(badges, 'موجودی: بررسی‌نشده', 'caution');
       addBadge(badges, 'قیمت: مشاهده نشده', 'caution');
@@ -638,7 +635,7 @@ async function initKnowledgeExplorer() {
       linkHost.appendChild(make('span', 'kg-candidate-note', 'این مورد فقط یک نامزد پژوهشی است؛ مقصد محصول تأیید نشده است.'));
     }
 
-    $('kgFocusButton').hidden = focusedNodeId === node.id;
+    $('kgFocusButton').hidden = focusedNodeId === node.id || !relationChildren(node).length;
     $('kgLiveQueryButton').hidden = false;
     $('kgLiveQueryButton').onclick = () => {
       const liveInput = document.getElementById('query');
@@ -671,7 +668,7 @@ async function initKnowledgeExplorer() {
     expanded = new Set([node.id]);
     renderGraph();
     describeSelection(node);
-    $('kgGraphViewport').scrollLeft = $('kgGraphViewport').scrollWidth;
+    $('kgGraphViewport').scrollLeft = Math.max(0, ($('kgGraphViewport').scrollWidth - $('kgGraphViewport').clientWidth) / 2);
   }
 
   function renderGraph() {
@@ -688,7 +685,7 @@ async function initKnowledgeExplorer() {
     $('kgInspectorType').textContent = 'نقشه تعاملی دانش';
     $('kgInspectorTitle').textContent = 'یک گره را انتخاب کن';
     $('kgInspectorDescription').textContent =
-      'از یکی از موضوعات اصلی شروع کن، شاخه‌های آن را باز کن و از دسته‌های فروشگاه به مفاهیم فنی، سامانه‌ها و کالاهای مرتبط برس.';
+      'از ریشه دسته‌بندی‌ها شروع کن و با باز کردن هر شاخه، مرحله‌به‌مرحله به زیرگروه‌ها برس. موارد مرجع تاریخی با برچسب هشدار از داده‌های مشاهده‌شده فعلی جدا شده‌اند.';
     $('kgInspectorBadges').replaceChildren();
     $('kgInspectorRelations').replaceChildren();
     $('kgInspectorProductLink').replaceChildren();
@@ -788,10 +785,12 @@ async function initKnowledgeExplorer() {
     graph = await response.json();
     nodeMap = new Map(graph.nodes.map(node => [node.id, node]));
 
-    $('kgVersion').textContent = 'گراف دانش ' + graph.graph_version;
+    $('kgVersion').textContent = 'درخت دسته‌بندی ' + graph.graph_version;
+    const rootCount = graph.nodes.filter(node => /^store\\.root\\.\\d{2}$/.test(node.id)).length;
+    const categoryCount = graph.nodes.filter(node => node.node_type === 'store_category' && node.id !== 'store.root.all').length;
+    const legacyCount = graph.nodes.filter(node => node.taxonomy_origin === 'community_legacy_snapshot').length;
     $('kgCounts').textContent =
-      graph.nodes.filter(node => node.node_type === 'topic').length + ' موضوع اصلی · ' +
-      graph.nodes.length + ' گره · ' + graph.relations.length + ' ارتباط';
+      rootCount + ' دسته اصلی مشاهده‌شده · ' + categoryCount + ' گره دسته‌بندی · ' + legacyCount + ' مرجع تاریخی';
     resetInspector();
     renderGraph();
     panCanvas();
@@ -818,8 +817,9 @@ async function initKnowledgeExplorer() {
     $('kgZoomOut').addEventListener('click', () => zoomBy(-.1));
     $('kgZoomReset').addEventListener('click', () => {
       zoom = 1;
+      $('kgGraphViewport').dataset.centeredOnce = '';
       drawGraph();
-      $('kgGraphViewport').scrollLeft = $('kgGraphViewport').scrollWidth;
+      $('kgGraphViewport').scrollLeft = Math.max(0, ($('kgGraphViewport').scrollWidth - $('kgGraphViewport').clientWidth) / 2);
     });
     $('kgFocusButton').addEventListener('click', () => {
       const node = nodeMap.get(selectedNodeId);
@@ -828,7 +828,8 @@ async function initKnowledgeExplorer() {
     $('kgShowAllRoots').addEventListener('click', () => {
       focusedNodeId = null;
       selectedNodeId = null;
-      expanded.clear();
+      expanded = new Set(['store.root.all']);
+      $('kgGraphViewport').dataset.centeredOnce = '';
       renderGraph();
       resetInspector();
     });
